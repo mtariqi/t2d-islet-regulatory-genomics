@@ -1,16 +1,10 @@
 #!/usr/bin/env python3
 # ==============================================================================
-# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
-# Script:       GSE221156_audit/scripts/inspect_beta_h5ad.py
-# Description:  Inspect the CELLxGENE beta-cell H5AD: matrix encodings, shapes and metadata fields.
-#
-# Author:       Md Tariqul Islam
-# Affiliation:  Northeastern University
-# ORCID:        https://orcid.org/0009-0009-6545-8040
-# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
-# License:      See LICENSE in the repository root
-# Citation:     See CITATION.cff in the repository root
-# Version:      Tracked in git; cite the tagged release used for analysis
+# Project     : t2d-islet-regulatory-genomics
+# File        : GSE221156_audit/scripts/inspect_beta_h5ad.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
 
 """Inspect H5AD metadata and matrix layout without loading expression into memory.

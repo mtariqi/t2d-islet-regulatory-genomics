@@ -1,17 +1,12 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
-# Script:       scripts/robustness/disease_chemistry_interaction.R
-# Description:  Test whether the T2D effect differs between V2 and V3 chemistry (core genes and proteasome module).
-#
-# Author:       Md Tariqul Islam
-# Affiliation:  Northeastern University
-# ORCID:        https://orcid.org/0009-0009-6545-8040
-# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
-# License:      See LICENSE in the repository root
-# Citation:     See CITATION.cff in the repository root
-# Version:      Tracked in git; cite the tagged release used for analysis
+# Project     : t2d-islet-regulatory-genomics
+# File        : scripts/robustness/disease_chemistry_interaction.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
+
 #
 # Run from the repository root:
 #   Rscript scripts/robustness/disease_chemistry_interaction.R 2>&1 | tee logs/disease_chemistry_interaction.log

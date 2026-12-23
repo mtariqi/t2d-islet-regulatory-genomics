@@ -1,17 +1,12 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
-# Script:       scripts/validation/replicate_EMTAB5061.R
-# Description:  Pre-registered replication in E-MTAB-5061: beta-cell pseudobulk and frozen gene-set scores.
-#
-# Author:       Md Tariqul Islam
-# Affiliation:  Northeastern University
-# ORCID:        https://orcid.org/0009-0009-6545-8040
-# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
-# License:      See LICENSE in the repository root
-# Citation:     See CITATION.cff in the repository root
-# Version:      Tracked in git; cite the tagged release used for analysis
+# Project     : t2d-islet-regulatory-genomics
+# File        : scripts/validation/replicate_EMTAB5061.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
+
 #
 # Run from the repository root, after the count file has fully downloaded:
 #   Rscript scripts/validation/replicate_EMTAB5061.R 2>&1 | tee logs/replicate_EMTAB5061.log
