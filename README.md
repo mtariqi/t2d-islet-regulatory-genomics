@@ -27,6 +27,8 @@ This repository implements an audited donor-level analysis of public human beta-
 
 The badges above are descriptive project labels, not automated checks. No CI, coverage, license, DOI for this repository, container, or workflow-engine certification is claimed.
 
+<img width="562" height="1123" alt="image" src="https://github.com/user-attachments/assets/4e2adbd2-cb26-4425-a5db-be1adc10d40b" />
+
 
 ## Contents
 
