@@ -67,7 +67,7 @@ g <- ggplot(e, aes(estimate_T2D_minus_ND, key)) +
   scale_fill_manual(values = c(primary = "#D55E00", sensitivity = "white", pooled = "black"), guide = "none") +
   scale_y_discrete(labels = function(x) sub("^[^|]*\\|", "", x)) +
   facet_grid(cohort ~ score_f, scales = "free_y", space = "free_y") +
-  labs(x = "Score difference, T2D minus ND (z units, 95% CI)", y = NULL,
+  labs(x = "Score difference, T2D minus ND (score units, 95% CI)", y = NULL,
        caption = "Filled circles: primary analysis. Open circles: sensitivity analyses. Diamonds: pre-registered pooled estimate.") +
   theme_classic(base_size = 8) +
   theme(strip.background = element_blank(), strip.text = element_text(face = "bold"),

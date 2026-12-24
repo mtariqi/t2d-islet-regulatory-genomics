@@ -230,7 +230,7 @@ p5b <- ggplot(hm, aes(col, gene, fill = lfc)) +
   geom_point(data = hm[hm$sig %in% TRUE, ], shape = 8, size = 0.8, colour = "black") +
   scale_fill_gradient2(low = "#0072B2", mid = "white", high = "#D55E00",
                        limits = c(-lim, lim), name = "log2 FC") +
-  labs(x = NULL, y = NULL, tag = "B", caption = "* FDR < 0.05 in that method and model") +
+  labs(x = NULL, y = NULL, tag = "C", caption = "* FDR < 0.05 in that method and model") +
   theme_pub + theme(axis.text.y = element_text(face = "italic", size = 6),
                     axis.text.x = element_text(angle = 35, hjust = 1), axis.line = element_blank(), axis.ticks = element_blank(),
                     plot.caption = element_text(size = 6))
@@ -250,7 +250,7 @@ p5c <- ggplot(meta, aes(disease, module_score, colour = disease)) +
              size = 1.4, alpha = 0.9) +
   scale_colour_manual(values = pal_dis, guide = "none") +
   scale_shape_manual(values = shape_ch, name = "Chemistry") +
-  labs(x = NULL, y = "Module score\n(mean z-scored log2 CPM, 29 genes)", tag = "C",
+  labs(x = NULL, y = "Module score\n(mean z-scored log2 CPM, 29 genes)", tag = "D",
        caption = "Descriptive only: genes were selected from these donors.") +
   theme_pub + theme(plot.caption = element_text(size = 6, hjust = 0))
 save_fig(p5c, "Figure5C_proteasome_module_score_by_donor", 85, 75)
