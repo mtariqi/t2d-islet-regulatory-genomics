@@ -100,11 +100,11 @@ Prediabetes contrasts and pathway interpretation are planned secondary analyses.
 | 4. Design and QC | Check full-rank models; inspect PCA, count metrics, clustering, and repeated UMAP. | Complete |
 | 5. Differential expression | Fit DESeq2 and robust edgeR QL models with matched within-analysis gene filters. | Complete |
 | 6. Robustness | Compare methods and sensitivity models; preserve complete and core gene tables. | Complete |
-| 7. Candidate influence | Produce donor plots and leave-one-donor-out model refits. | Descriptive summaries reviewed; plots/refits pending |
-| 8. Pathways and PD | Ranked pathway analysis with versioned gene sets; explicitly defined PD contrasts. | Planned |
+| 7. Candidate influence | Produce donor plots and leave-one-donor-out model refits. | Complete; 279 of 285 core genes strictly LODO-supported, 270 significant in every refit |
+| 8. Pathways and PD | Ranked pathway analysis with versioned gene sets; explicitly defined PD contrasts. | Complete for pathways; PD contrasts not run |
 | 9. Genetics | Audit GWAS/eQTL sources; harmonize builds/alleles; assess LD and multiple signals. | Planned |
 | 10. Colocalization/chromatin | Signal-aware colocalization, prior sensitivity, and compatible regulatory-element evidence. | Planned |
-| 11. Replication/validation | Independent donor cohort, candidate prioritization, and functional follow-up. | Planned |
+| 11. Replication/validation | Independent donor cohort, candidate prioritization, and functional follow-up. | Replication complete (GSE153855, E-MTAB-5061); functional follow-up planned |
 
 Future functional work should specify the beta-cell model, independent biological replicates, perturbation and negative controls, molecular readouts, and functional endpoints before experimentation. No wet-laboratory experiment was performed in this computational phase.
 
