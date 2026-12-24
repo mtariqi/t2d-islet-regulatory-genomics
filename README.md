@@ -23,7 +23,7 @@ This repository implements an audited donor-level analysis of public human beta-
 **Current scope:** data audit, count validation, donor pseudobulk, exploratory QC, DESeq2–edgeR comparison, model-sensitivity and leave-one-donor-out analysis, a disease × chemistry interaction test, pathway analysis, and pre-registered replication in two independent cohorts (GSE153855, E-MTAB-5061) with random-effects pooling are complete. Genetic integration and functional validation remain planned. Findings are observational associations; they do not establish genetic causality.
 
 **Maintainer:** Md. Tariqul Islam · [GitHub](https://github.com/mtariqi) · [ORCID](https://orcid.org/0009-0009-6545-8040)  
-**Documentation updated:** October 5, 2026. Analysis milestone: October 4, 2026, America/Toronto.
+**Documentation updated:** December 23, 2026. Analysis milestone: December 23, 2026., America/Toronto.
 
 The badges above are descriptive project labels, not automated checks. No CI, coverage, license, DOI for this repository, container, or workflow-engine certification is claimed.
 
