@@ -52,7 +52,8 @@ make_panel <- function(sub, subtitle) {
     geom_point(size = 1.5, alpha = 0.9) +
     facet_grid(neighbours ~ seed_f, scales = "free") +
     scale_colour_manual(values = pal, name = "Disease") +
-    scale_shape_manual(values = shapes, name = "Chemistry") +
+    (if (length(unique(x$chemistry)) > 1) scale_shape_manual(values = shapes, name = "Chemistry")
+     else scale_shape_manual(values = shapes, guide = "none")) +
     labs(x = "UMAP 1", y = "UMAP 2", subtitle = subtitle) +
     theme_classic(base_size = 8) +
     theme(strip.background = element_blank(),
