@@ -1,6 +1,6 @@
 # T2D Islet Regulatory Genomics
 
-[![Status](https://img.shields.io/badge/Status-expression_analysis_complete-2878B5)](#current-results)
+[![Status](https://img.shields.io/badge/Status-analysis_and_replication_complete-2878B5)](#current-results)
 [![Genetic integration](https://img.shields.io/badge/Genetic_integration-planned-orange)](#research-plan)
 [![Python](https://img.shields.io/badge/Python-h5py_%7C_NumPy-3776AB?logo=python&logoColor=white)](#tools-and-methods)
 [![R](https://img.shields.io/badge/R-Bioconductor-276DC3?logo=r&logoColor=white)](#tools-and-methods)
@@ -20,7 +20,7 @@
 
 This repository implements an audited donor-level analysis of public human beta-cell transcriptomes. The broader research plan connects T2D susceptibility variants to regulatory elements, genes, and beta-cell responses through GWAS, islet eQTL colocalization, chromatin annotation, and independent validation.
 
-**Current scope:** data audit, count validation, donor pseudobulk, exploratory QC, DESeq2–edgeR comparison, and model-sensitivity analysis are complete. Genetic integration and independent replication remain planned. Findings are observational associations; they do not establish genetic causality.
+**Current scope:** data audit, count validation, donor pseudobulk, exploratory QC, DESeq2–edgeR comparison, model-sensitivity and leave-one-donor-out analysis, a disease × chemistry interaction test, pathway analysis, and pre-registered replication in two independent cohorts (GSE153855, E-MTAB-5061) with random-effects pooling are complete. Genetic integration and functional validation remain planned. Findings are observational associations; they do not establish genetic causality.
 
 **Maintainer:** Md. Tariqul Islam · [GitHub](https://github.com/mtariqi) · [ORCID](https://orcid.org/0009-0009-6545-8040)  
 **Documentation updated:** October 5, 2026. Analysis milestone: October 4, 2026, America/Toronto.
