@@ -1,0 +1,6 @@
+cores: 6
+printshellcmds: true
+rerun-incomplete: true
+keep-going: false
+resources:
+  mem_mb: 16000

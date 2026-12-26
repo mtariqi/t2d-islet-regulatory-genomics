@@ -1,4 +1,7 @@
-INDEPENDENCE_CONFIRMED=TRUE
+INDEPENDENCE_CONFIRMED=FALSE
+PRIMARY_POOLING_ALLOWED=FALSE
+EXPLORATORY_POOLING_ALLOWED=TRUE
+# Post-analysis reconciliation: distinct reported procurement sources; donor non-overlap unconfirmed.
 # Source: Martinez-Lopez et al. 2025 Nat Commun (doi:10.1038/s41467-025-65060-z), Methods and Results.
 # Dataset 1 = Nordic Network for Islet Transplantation (Sweden); matches GSE153855 (3,383 cells, 11 donors vs 3,645 cells, 12 donors).
 # Dataset 2 = Prodo Laboratories (USA); its previously published subset (6 non-T2D, 4 T2D) matches E-MTAB-5061.

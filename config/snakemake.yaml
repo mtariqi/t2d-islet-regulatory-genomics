@@ -1,0 +1,23 @@
+project:
+  name: t2d-islet-regulatory-genomics
+  seed: 42
+
+discovery:
+  accession: GSE221156
+  h5ad: data/raw/GSE221156/beta_cells.h5ad
+  checksum: data/raw/GSE221156/beta_cells.h5ad.sha256
+
+validation:
+  GSE153855:
+    directory: data/raw/validation/GSE153855
+  EMTAB5061:
+    directory: data/raw/validation/E-MTAB-5061
+
+signatures:
+  core279: config/gene_sets/core279_strict.tsv
+  kchannel5: config/gene_sets/kchannel5.tsv
+  proteasome29: config/gene_sets/proteasome29.tsv
+
+resources:
+  threads: 6
+  mem_mb: 16000

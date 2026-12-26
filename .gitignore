@@ -1,11 +1,18 @@
 data/raw/
 data/interim/
-data/processed/
+data/processed/*
+!data/processed/literature/
+data/processed/literature/*
+!data/processed/literature/v26_signatures/
+data/processed/literature/v26_signatures/*
+!data/processed/literature/v26_signatures/*.tsv
+data/external/
 results/
 .env
 .env.*
 !.env.example
 .venv/
+.venv-*/
 __pycache__/
 *.py[cod]
 .Rhistory
@@ -22,21 +29,11 @@ work/
 *.cram
 *.h5ad
 *.h5
-
-# Generated outputs
 logs/
 figures/manuscript/
-
-# Drafts and previews (not part of the code release)
+figures/interactive/
+reports/reproducibility/GSE153855_sex_audit/
 Manuscript/
-*.docx
-banner*_preview.png
-
-# Generated outputs
-logs/
-figures/manuscript/
-
-# Drafts and previews (not part of the code release)
-Manuscript/
+journals-related/
 *.docx
 banner*_preview.png
