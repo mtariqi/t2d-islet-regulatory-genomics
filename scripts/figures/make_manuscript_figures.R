@@ -1,10 +1,16 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Project     : t2d-islet-regulatory-genomics
-# File        : scripts/figures/make_manuscript_figures.R
-# Author      : Md Tariqul Islam | Northeastern University
-# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
-#               University of Arkansas for Medical Sciences
+# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
+# Script:       scripts/figures/make_manuscript_figures.R
+# Description:  Data-driven manuscript figures: volcano, donor expression, module heatmap and scores, PCA.
+#
+# Author:       Md Tariqul Islam
+# Affiliation:  Northeastern University
+# ORCID:        https://orcid.org/0009-0009-6545-8040
+# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
+# License:      See LICENSE in the repository root
+# Citation:     See CITATION.cff in the repository root
+# Version:      Tracked in git; cite the tagged release used for analysis
 # ==============================================================================
 
 # Data-driven manuscript figures for t2d-islet-regulatory-genomics.
@@ -33,9 +39,9 @@ res_dir      <- "results/expression/GSE221156"
 res_files    <- c(Primary = "primary_DESeq2_edgeR.tsv",
                   `BMI-adjusted` = "BMI_sensitivity_DESeq2_edgeR.tsv",
                   `V3 only` = "V3_only_DESeq2_edgeR.tsv")
-core_path    <- "metadata/GSE221156_expression/core_supported_genes.tsv"
+core_path    <- "results/expression/GSE221156/robustness/core_supported_genes.tsv"
 module_path  <- "config/gene_sets/proteasome29.tsv"
-out_dir      <- "figures/manuscript"
+out_dir      <- Sys.getenv("T2D_FIGURE_OUT_DIR", unset = "figures/manuscript")
 excit_genes  <- c("KCNA1", "KCNAB1", "KCNAB2", "KCNH8", "KCNJ2", "NTRK2")
 
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
@@ -84,10 +90,10 @@ pr <- res$Primary
 pr$joint <- pr$DESeq2_FDR_no_independent_filter < 0.05 & pr$edgeR_FDR < 0.05 &
             sign(pr$DESeq2_log2FC) == sign(pr$edgeR_log2FC)
 pr$class <- ifelse(pr$gene_id %in% core$gene_id, "Core (285)",
-            ifelse(pr$joint, "Primary, both methods", "Not significant"))
-pr$class <- factor(pr$class, levels = c("Not significant", "Primary, both methods", "Core (285)"))
+            ifelse(pr$joint, "Primary, both methods", "Other tested genes"))
+pr$class <- factor(pr$class, levels = c("Other tested genes", "Primary, both methods", "Core (285)"))
 pr <- pr[order(pr$class), ]
-cls_col <- c("Not significant" = "grey80", "Primary, both methods" = "#56B4E9", "Core (285)" = "#D55E00")
+cls_col <- c("Other tested genes" = "grey80", "Primary, both methods" = "#56B4E9", "Core (285)" = "#D55E00")
 message("Primary jointly significant (recomputed): ", sum(pr$joint, na.rm = TRUE),
         "; core genes found in table: ", sum(pr$class == "Core (285)"))
 
@@ -96,7 +102,7 @@ top_core <- head(pr[pr$class == "Core (285)", ][order(pr$DESeq2_FDR_no_independe
 lab <- unique(rbind(pr[pr$gene_symbol %in% c(excit_genes, "MPP1", "PHLDB2", "DACT2"), ], top_core))
 message("Volcano labels: ", paste(lab$gene_symbol, collapse = ", "))
 # x-range from significant genes, with outliers outside it drawn at the edge
-xlim_v <- max(abs(pr$DESeq2_log2FC[pr$class != "Not significant"]), na.rm = TRUE) * 1.1
+xlim_v <- max(abs(pr$DESeq2_log2FC[pr$class != "Other tested genes"]), na.rm = TRUE) * 1.1
 pr$x_plot <- pmax(pmin(pr$DESeq2_log2FC, xlim_v), -xlim_v)
 lab$x_plot <- lab$DESeq2_log2FC
 n_clip <- sum(abs(pr$DESeq2_log2FC) > xlim_v, na.rm = TRUE)
@@ -140,6 +146,7 @@ pB <- ggplot(pr, aes(x_plot, y_plot, colour = class)) +
        y = expression(log[2]~"fold-change (edgeR)"), tag = "B") +
   theme_pub
 
+if (!requireNamespace("patchwork", quietly = TRUE)) stop("patchwork is required for Figure 2")
 if (requireNamespace("patchwork", quietly = TRUE)) {
   save_fig(patchwork::wrap_plots(pA, pB, widths = c(1.2, 1)),
            "Figure2_volcano_and_method_concordance", 180, 85)
@@ -203,7 +210,7 @@ p4 <- ggplot(d4, aes(disease, logCPM, colour = disease)) +
   theme_pub + theme(legend.position = "right", plot.caption = element_text(size = 6, hjust = 0))
 save_fig(p4, "Figure4B_excitability_donor_expression", 180, 62)
 
-# ---------------- Figure 5B: per-gene heatmap across models and methods ----------------
+# ---------------- Figure 5C (legacy file prefix Figure5B): per-gene heatmap across models and methods ----------------
 mod_ids <- module$gene_id
 hm <- do.call(rbind, lapply(names(res), function(m) {
   d <- res[[m]][match(mod_ids, res[[m]]$gene_id), ]
@@ -224,13 +231,13 @@ p5b <- ggplot(hm, aes(col, gene, fill = lfc)) +
   geom_point(data = hm[hm$sig %in% TRUE, ], shape = 8, size = 0.8, colour = "black") +
   scale_fill_gradient2(low = "#0072B2", mid = "white", high = "#D55E00",
                        limits = c(-lim, lim), name = "log2 FC") +
-  labs(x = NULL, y = NULL, tag = "B", caption = "* FDR < 0.05 in that method and model") +
+  labs(x = NULL, y = NULL, tag = "C", caption = "* FDR < 0.05 in that method and model") +
   theme_pub + theme(axis.text.y = element_text(face = "italic", size = 6),
                     axis.text.x = element_text(angle = 35, hjust = 1), axis.line = element_blank(), axis.ticks = element_blank(),
                     plot.caption = element_text(size = 6))
 save_fig(p5b, "Figure5B_proteasome_per_gene_heatmap", 95, 120)
 
-# ---------------- Figure 5C: per-donor module score ----------------
+# ---------------- Figure 5D: per-donor module score (legacy file prefix Figure5C) ----------------
 ok <- mod_ids[mod_ids %in% rownames(lcpm)]
 message("Module genes passing QC filter: ", length(ok), "/29")
 z <- t(scale(t(lcpm[ok, , drop = FALSE])))
@@ -244,7 +251,7 @@ p5c <- ggplot(meta, aes(disease, module_score, colour = disease)) +
              size = 1.4, alpha = 0.9) +
   scale_colour_manual(values = pal_dis, guide = "none") +
   scale_shape_manual(values = shape_ch, name = "Chemistry") +
-  labs(x = NULL, y = "Module score\n(mean z-scored log2 CPM, 29 genes)", tag = "C",
+  labs(x = NULL, y = "Module score\n(mean z-scored log2 CPM, 29 genes)", tag = "D",
        caption = "Descriptive only: genes were selected from these donors.") +
   theme_pub + theme(plot.caption = element_text(size = 6, hjust = 0))
 save_fig(p5c, "Figure5C_proteasome_module_score_by_donor", 85, 75)

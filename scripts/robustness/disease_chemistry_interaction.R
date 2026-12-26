@@ -1,12 +1,17 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Project     : t2d-islet-regulatory-genomics
-# File        : scripts/robustness/disease_chemistry_interaction.R
-# Author      : Md Tariqul Islam | Northeastern University
-# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
-#               University of Arkansas for Medical Sciences
+# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
+# Script:       scripts/robustness/disease_chemistry_interaction.R
+# Description:  Test whether the T2D effect differs between V2 and V3 chemistry (core genes and proteasome module).
+#
+# Author:       Md Tariqul Islam
+# Affiliation:  Northeastern University
+# ORCID:        https://orcid.org/0009-0009-6545-8040
+# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
+# License:      See LICENSE in the repository root
+# Citation:     See CITATION.cff in the repository root
+# Version:      Tracked in git; cite the tagged release used for analysis
 # ==============================================================================
-
 #
 # Run from the repository root:
 #   Rscript scripts/robustness/disease_chemistry_interaction.R 2>&1 | tee logs/disease_chemistry_interaction.log
@@ -31,7 +36,7 @@ suppressPackageStartupMessages({
 
 counts_path  <- "data/processed/GSE221156/beta_pseudobulk_counts.tsv.gz"
 samples_path <- "metadata/GSE221156_beta_pseudobulk_samples.tsv"
-core_path    <- "metadata/GSE221156_expression/core_supported_genes.tsv"
+core_path    <- "results/expression/GSE221156/robustness/core_supported_genes.tsv"
 module_path  <- "config/gene_sets/proteasome29.tsv"
 primary_path <- "results/expression/GSE221156/primary_DESeq2_edgeR.tsv"
 out_dir      <- "results/robustness/GSE221156/chemistry_interaction"

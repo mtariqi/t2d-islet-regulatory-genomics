@@ -1,12 +1,17 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Project     : t2d-islet-regulatory-genomics
-# File        : scripts/comparison/overlap_bandesh.R
-# Author      : Md Tariqul Islam | Northeastern University
-# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
-#               University of Arkansas for Medical Sciences
+# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
+# Script:       scripts/comparison/overlap_bandesh.R
+# Description:  Overlap and direction agreement between the 285 core genes and Bandesh et al. T2D beta-cell DEGs.
+#
+# Author:       Md Tariqul Islam
+# Affiliation:  Northeastern University
+# ORCID:        https://orcid.org/0009-0009-6545-8040
+# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
+# License:      See LICENSE in the repository root
+# Citation:     See CITATION.cff in the repository root
+# Version:      Tracked in git; cite the tagged release used for analysis
 # ==============================================================================
-
 #
 # Usage (from the repository root):
 #   Rscript scripts/comparison/overlap_bandesh.R <their_table.xlsx|.csv|.tsv> [sheet]

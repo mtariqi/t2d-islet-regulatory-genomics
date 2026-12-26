@@ -1,12 +1,17 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Project     : t2d-islet-regulatory-genomics
-# File        : scripts/validation/replicate_EMTAB5061.R
-# Author      : Md Tariqul Islam | Northeastern University
-# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
-#               University of Arkansas for Medical Sciences
+# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
+# Script:       scripts/validation/replicate_EMTAB5061.R
+# Description:  Pre-registered replication in E-MTAB-5061: beta-cell pseudobulk and frozen gene-set scores.
+#
+# Author:       Md Tariqul Islam
+# Affiliation:  Northeastern University
+# ORCID:        https://orcid.org/0009-0009-6545-8040
+# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
+# License:      See LICENSE in the repository root
+# Citation:     See CITATION.cff in the repository root
+# Version:      Tracked in git; cite the tagged release used for analysis
 # ==============================================================================
-
 #
 # Run from the repository root, after the count file has fully downloaded:
 #   Rscript scripts/validation/replicate_EMTAB5061.R 2>&1 | tee logs/replicate_EMTAB5061.log
@@ -122,6 +127,18 @@ up <- intersect(core$gene_symbol[core$expected_direction == "up"], rownames(z))
 dn <- intersect(core$gene_symbol[core$expected_direction == "down"], rownames(z))
 pg <- intersect(prot$gene_symbol, rownames(z))
 kg <- intersect(kch$gene_symbol, rownames(z))
+
+export_dir <- "results/validation/common_gene"
+dir.create(export_dir, recursive = TRUE, showWarnings = FALSE)
+saveRDS(
+  list(
+    z = z,
+    metadata = m,
+    membership = list(up = up, down = dn, potassium = kg, proteasome = pg)
+  ),
+  file.path(export_dir, "EMTAB5061_primary.rds")
+)
+
 cat("Genes used: core up", length(up), "/", sum(core$expected_direction == "up"),
     "| core down", length(dn), "/", sum(core$expected_direction == "down"),
     "| proteasome", length(pg), "/ 29 | K-channel", length(kg), "/ 5\n")
@@ -137,7 +154,7 @@ fit_score <- function(s, adjusted) {
   cf <- summary(f)$coefficients; ci <- confint(f); r <- "disT2D"
   data.frame(donor_set = if (adjusted) "primary_min10" else "sens_unadjusted",
              n_ND = sum(m$dis == "ND"), n_T2D = sum(m$dis == "T2D"), score = s, genes_used = n_used[[s]],
-             estimate_T2D_minus_ND = cf[r, 1], ci_low = ci[r, 1], ci_high = ci[r, 2],
+             estimate_T2D_minus_ND = cf[r, 1], se = cf[r, 2], df = df.residual(f), ci_low = ci[r, 1], ci_high = ci[r, 2],
              p_two_sided = cf[r, 4], expected = expect[[s]],
              direction_as_expected = sign(cf[r, 1]) == ifelse(expect[[s]] == "higher", 1, -1))
 }

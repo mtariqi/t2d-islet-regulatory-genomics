@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 # ==============================================================================
-# Project     : t2d-islet-regulatory-genomics
-# File        : scripts/figures/make_figs.py
-# Author      : Md Tariqul Islam | Northeastern University
-# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
-#               University of Arkansas for Medical Sciences
+# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
+# Script:       scripts/figures/make_figs.py
+# Description:  Manuscript summary figures (study design, robustness funnel, pathway genes, module summary).
+#
+# Author:       Md Tariqul Islam
+# Affiliation:  Northeastern University
+# ORCID:        https://orcid.org/0009-0009-6545-8040
+# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
+# License:      See LICENSE in the repository root
+# Citation:     See CITATION.cff in the repository root
+# Version:      Tracked in git; cite the tagged release used for analysis
 # ==============================================================================
-
 #
 # Run from figures/manuscript/:
 #   python3 ../../scripts/figures/make_figs.py

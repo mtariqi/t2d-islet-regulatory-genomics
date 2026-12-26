@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
 # ==============================================================================
-# Project     : t2d-islet-regulatory-genomics
-# File        : tools/add_script_headers.py
-# Author      : Md Tariqul Islam | Northeastern University
-# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
-#               University of Arkansas for Medical Sciences
+# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
+# Script:       tools/add_script_headers.py
+# Description:  Add the standard publication header to every script in the repository.
+#
+# Author:       Md Tariqul Islam
+# Affiliation:  Northeastern University
+# ORCID:        https://orcid.org/0009-0009-6545-8040
+# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
+# License:      See LICENSE in the repository root
+# Citation:     See CITATION.cff in the repository root
+# Version:      Tracked in git; cite the tagged release used for analysis
 # ==============================================================================
 
 """Add a standard publication header to every Python, R and shell script.

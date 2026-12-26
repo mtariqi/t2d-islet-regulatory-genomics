@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-# ==============================================================================
-# Project     : t2d-islet-regulatory-genomics
-# File        : tools/update_readme_status.py
-# Author      : Md Tariqul Islam | Northeastern University
-# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
-#               University of Arkansas for Medical Sciences
-# ==============================================================================
-
 """Update the README hypothesis table: H3 and H5 status, new H6 row, and the note below it.
 
 Run from the repository root:
