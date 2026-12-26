@@ -4,11 +4,17 @@ Donor-level human pancreatic beta-cell transcriptomics in type 2 diabetes (T2D).
 
 **Maintainer:** Md Tariqul Islam, Northeastern University · [ORCID](https://orcid.org/0009-0009-6545-8040)
 
-**Publication integration status — December 25, 2026:** V26 source-integration review branch. The research team completed numerical and scientific checks in its local research workspace; this branch incorporates the available source archive and figure-script corrections. It is not yet a fully regenerated publication release. See [integration status and reproducibility checklist](docs/publication_v26_integration.md). The [v1.0.1 release](https://github.com/mtariqi/t2d-islet-regulatory-genomics/releases/tag/v1.0.1) is a historical archive and must not be cited as containing the subsequent V26 changes.
+**Publication integration status — December 25, 2026:** The V26 source integration and author-header improvements have been merged into `main`. The research team completed numerical and scientific checks in its local research workspace; this repository incorporates the available source archive and figure-script corrections. The final laptop-verified publication workflow still requires reconciliation; this is not yet a fully regenerated publication release. See [integration status and reproducibility checklist](docs/publication_v26_integration.md). The [v1.0.1 release](https://github.com/mtariqi/t2d-islet-regulatory-genomics/releases/tag/v1.0.1) is a historical archive and must not be cited as containing the subsequent V26 changes.
 
 ## Research objective
 
 Characterize disease-associated beta-cell transcriptional programs using donor-level pseudobulk, explicit adjustment for measured technical and biological covariates, cross-method and cross-model sensitivity analyses, pathway analysis, and evaluation of frozen signatures in external cohorts. The donor—not the individual cell or library—is the independent sampling unit. This is observational transcriptomic research; it does not establish genetic causality, channel activity, protein abundance, or clinical utility.
+
+## Study overview
+
+![Study design, donor-level analytical workflow and donor distribution by sequencing chemistry](figures/readme/study_workflow.png)
+
+*Study design and workflow: 99,029 beta cells from 48 donors, donor-level pseudobulk, adjusted DESeq2/edgeR analysis, robustness and pathway assessment, and cohort-specific evaluation of frozen signatures. This schematic shows the locally audited analysis, not a fresh execution of this repository.*
 
 ## Data and analysis design
 
@@ -39,6 +45,12 @@ The following values describe the locally audited V26 analysis, not a fresh run 
 - Potassium-channel signature: only KCNAB2 remained jointly significant after center adjustment. The directional signature is an expression association, not a claim of electrophysiological mechanism.
 - Proteasome29: no genes jointly significant after center adjustment; one near-zero sign reversal in the DESeq2 center-plus-BMI matched comparison. Module evidence is exploratory and external score confidence intervals include zero.
 
+### Differential expression and method agreement
+
+![Volcano plot distinguishing the 285 core genes, other joint discoveries and other tested genes; DESeq2 and edgeR log-fold-change concordance](figures/readme/discovery_method_concordance.png)
+
+*Primary T2D-versus-ND analysis: 913 joint discoveries, including the 285 cross-model core genes; DESeq2–edgeR effect correlation is approximately 0.987 (Spearman). The volcano view uses the plotting limits defined in the figure script; the underlying estimates are not altered.*
+
 ### External cohort results
 
 Primary donor set: at least 10 beta cells per donor. The direction-aware scores were constructed using the frozen gene sets and available genes in each cohort. Estimates are T2D minus ND in score units; confidence intervals are 95%.
@@ -53,6 +65,34 @@ GSE153855 originally lacked reported sex and age metadata; E-MTAB-5061's primary
 
 **No primary pooled inference.** The procurement evidence does not confirm donor non-overlap between the two external cohorts. The primary results are therefore cohort-specific, and any pooled estimates are conditional exploratory sensitivity analyses only. See [validation gate](config/validation_independence.txt). The source-study concordance and external analyses do not establish universal independent replication.
 
+### Cohort-specific score estimates
+
+![Forest plot of Core279, Potassium5 and Proteasome29 score differences across GSE153855 and E-MTAB-5061, with 95 percent confidence intervals; no pooled estimate](figures/readme/external_cohort_scores.png)
+
+*Primary and sensitivity donor sets are shown separately. The positive Core279 and Potassium5 estimates are stronger in GSE153855; the E-MTAB-5061 primary confidence intervals include zero. Proteasome29 remains inconclusive. No pooled estimate is displayed because donor non-overlap has not been established.*
+
+### Additional sensitivity and source-study comparisons
+
+<details>
+<summary><strong>Procurement-center sensitivity (26 complete-case donors)</strong></summary>
+
+![Center-by-disease distribution, joint differential-expression counts, core effect stability, potassium and proteasome signatures](figures/readme/center_sensitivity.png)
+
+*Effect direction is retained across all 276 tested Core279 genes, although gene-level significance is substantially attenuated. Center and disease are imbalanced; fewer degrees of freedom and reduced disease information complicate interpretation. Only KCNAB2 retained joint significance among the five potassium-channel genes.*
+
+</details>
+
+<details>
+<summary><strong>Bandesh source-study concordance (same discovery dataset)</strong></summary>
+
+![Ensembl-matched signature overlap, Core285 effect concordance and descriptive overlap enrichment compared with Bandesh et al.](figures/readme/source_study_concordance.png)
+
+*Of 280 comparable Core285 genes, 255 overlap the source-study DEGs and all 255 agree in direction. This is same-dataset analytical concordance, not independent replication.*
+
+</details>
+
+The [README figure gallery](figures/readme/README.md) records the origin and SHA256 checksums of these aggregate static figure exports. They are sourced from the reviewed local V26 outputs, not newly regenerated by GitHub Actions. No interactive Plotly assets or donor-level scores are included.
+
 ## Repository guide
 
 | Path | Purpose |
@@ -65,6 +105,7 @@ GSE153855 originally lacked reported sex and age metadata; E-MTAB-5061's primary
 | `scripts/robustness/` | Chemistry, BMI and center sensitivity and audits |
 | `scripts/validation/` | Cohort-specific validation, source checks and exploratory inferred-pattern sensitivity |
 | `scripts/figures/` | Static manuscript and supplement figure scripts |
+| `figures/readme/` | Static aggregate research figures and provenance checksums |
 | `workflow/Snakefile` | Snakemake workflow from the supplied research-source archive |
 | `docs/` | Analysis plans, deviations, integration status and limitations |
 
@@ -85,7 +126,7 @@ sha256sum -c reports/literature/v26_signatures.sha256
 snakemake --snakefile workflow/Snakefile --workflow-profile workflow/profiles/local --cores 6 --dry-run
 ```
 
-A complete dry run requires the local source data and manifests. The final publication-specific regeneration gate must be synced from the validated local publication checkout before this branch is promoted to a release.
+A complete dry run requires the local source data and manifests. The final publication-specific regeneration gate must be synced from the validated local publication checkout before `main` is promoted to a fully verified publication release.
 
 ## Reproducibility and data policy
 
