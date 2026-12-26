@@ -1,3 +1,16 @@
+# ==============================================================================
+# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
+# Script:       scripts/validation/meta_modified_HK.R
+#
+# Author:       Md Tariqul Islam
+# Affiliation:  Northeastern University
+# ORCID:        https://orcid.org/0009-0009-6545-8040
+# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
+# License:      See LICENSE in the repository root
+# Citation:     See CITATION.cff in the repository root
+# Version:      Tracked in git; cite the tagged release used for analysis
+# ==============================================================================
+
 library(metafor)
 gate <- trimws(readLines("config/validation_independence.txt", warn = FALSE))
 stopifnot(identical(gate[grepl("^INDEPENDENCE_CONFIRMED=", gate)], "INDEPENDENCE_CONFIRMED=FALSE"),

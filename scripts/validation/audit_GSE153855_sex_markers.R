@@ -1,4 +1,17 @@
 #!/usr/bin/env Rscript
+# ==============================================================================
+# Project:      T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes
+# Script:       scripts/validation/audit_GSE153855_sex_markers.R
+#
+# Author:       Md Tariqul Islam
+# Affiliation:  Northeastern University
+# ORCID:        https://orcid.org/0009-0009-6545-8040
+# Repository:   https://github.com/mtariqi/t2d-islet-regulatory-genomics
+# License:      See LICENSE in the repository root
+# Citation:     See CITATION.cff in the repository root
+# Version:      Tracked in git; cite the tagged release used for analysis
+# ==============================================================================
+
 # V26 exploratory donor expression-marker audit; no sex labels or model fits.
 # Run at the repository root; one optional output directory argument.
 args <- commandArgs(trailingOnly=TRUE)
