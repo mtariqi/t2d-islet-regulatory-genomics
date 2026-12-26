@@ -1,0 +1,201 @@
+{
+  "frozen_manifests": [
+    "reports/literature/v26_signatures.sha256",
+    "config/gene_sets/prereg_v2.sha256",
+    "config/gene_sets/proteasome29.sha256",
+    "reports/reproducibility/checkpoints/bandesh_comparison_verified.sha256",
+    "reports/reproducibility/checkpoints/bandesh_candidate_audit.sha256",
+    "reports/reproducibility/checkpoints/yang_candidates_verified.sha256",
+    "reports/reproducibility/checkpoints/chen_romero_verified.sha256",
+    "reports/reproducibility/checkpoints/cross_study_verified.sha256",
+    "reports/reproducibility/checkpoints/center_metadata_verified.sha256",
+    "reports/reproducibility/checkpoints/center_sensitivity_verified.sha256",
+    "reports/reproducibility/checkpoints/GSE153855_sex_sensitivity_verified.sha256",
+    "reports/reproducibility/checkpoints/GSE153855_upstream_scripts.sha256",
+    "reports/reproducibility/checkpoints/GSE153855_before_sex_sensitivity.sha256",
+    "reports/reproducibility/checkpoints/v26_pooling_correction.sha256",
+    "reports/reproducibility/checkpoints/chemistry_numerical_verified.sha256",
+    "reports/reproducibility/checkpoints/upstream_DE_numerical_verified.sha256"
+  ],
+  "bandesh_source": "data/external/bandesh2026_beta_T2DvsND_EV7.tsv",
+  "branches": {
+    "literature": {
+      "commands": [
+        [
+          "python",
+          "scripts/literature/compare_bandesh.py"
+        ],
+        [
+          "python",
+          "scripts/literature/compare_yang_candidates.py"
+        ],
+        [
+          "python",
+          "scripts/literature/compare_chen_romero.py"
+        ],
+        [
+          "python",
+          "scripts/literature/cross_study_direction_audit.py"
+        ],
+        [
+          "python",
+          "workflow/scripts/derive_bandesh_candidate_audit.py"
+        ]
+      ],
+      "inputs": [
+        "data/processed/literature/v26_signatures/Core279.tsv",
+        "data/processed/literature/v26_signatures/Core285.tsv",
+        "data/processed/literature/v26_signatures/Potassium5.tsv",
+        "data/processed/literature/v26_signatures/Primary913.tsv",
+        "data/processed/literature/v26_signatures/Primary_tested_universe.tsv",
+        "data/processed/literature/v26_signatures/Proteasome29.tsv",
+        "data/external/bandesh2026_beta_T2DvsND_EV7.tsv",
+        "results/expression/GSE221156/primary_DESeq2_edgeR.tsv",
+        "scripts/literature/compare_bandesh.py",
+        "scripts/literature/compare_yang_candidates.py",
+        "scripts/literature/compare_chen_romero.py",
+        "scripts/literature/cross_study_direction_audit.py",
+        "workflow/scripts/derive_bandesh_candidate_audit.py"
+      ],
+      "reference_outputs": [
+        "results/literature/gene_overlap/bandesh_ambiguous_records.tsv",
+        "results/literature/gene_overlap/bandesh_ensembl_overlap_summary.tsv",
+        "results/literature/gene_overlap/bandesh_unambiguous.tsv",
+        "results/literature/gene_overlap/Core279_vs_Bandesh.tsv",
+        "results/literature/gene_overlap/Core285_vs_Bandesh.tsv",
+        "results/literature/gene_overlap/Potassium5_vs_Bandesh.tsv",
+        "results/literature/gene_overlap/Primary913_vs_Bandesh.tsv",
+        "results/literature/gene_overlap/Proteasome29_vs_Bandesh.tsv",
+        "results/literature/gene_overlap/bandesh_mapping_audit.json",
+        "results/literature/gene_overlap/Core285_comparable_nonsignificant.tsv",
+        "results/literature/gene_overlap/Core285_remaining_candidate_audit.tsv",
+        "results/literature/yang2026/yang_candidate_overlap_details.tsv",
+        "results/literature/yang2026/yang_candidate_overlap_summary.tsv",
+        "results/literature/yang2026/yang_candidate_validation.json",
+        "results/literature/chen_romero2026/candidate_overlap_details.tsv",
+        "results/literature/chen_romero2026/candidate_overlap_summary.tsv",
+        "results/literature/chen_romero2026/validation.json",
+        "results/literature/cross_study/cross_study_gene_direction.tsv",
+        "results/literature/cross_study/cross_study_overlap_summary.tsv",
+        "results/literature/cross_study/cross_study_mapping_audit.tsv",
+        "results/literature/cross_study/cross_study_mapping_changes.tsv",
+        "results/literature/cross_study/cross_study_candidate_matrix.tsv",
+        "results/literature/cross_study/cross_study_unique_direction_evidence.tsv",
+        "results/literature/cross_study/literature_validation_gate.json"
+      ],
+      "extra_outputs": [
+        "results/literature/gene_overlap/Core285_absent_genes.tsv"
+      ],
+      "memory_mb": 3000
+    },
+    "center": {
+      "commands": [
+        [
+          "python",
+          "scripts/robustness/audit_center_metadata.py"
+        ],
+        [
+          "Rscript",
+          "scripts/robustness/check_center_design.R"
+        ],
+        [
+          "Rscript",
+          "scripts/robustness/center_sensitivity.R"
+        ],
+        [
+          "python",
+          "scripts/robustness/audit_center_sensitivity.py"
+        ]
+      ],
+      "inputs": [
+        "data/processed/literature/v26_signatures/Core279.tsv",
+        "data/processed/literature/v26_signatures/Core285.tsv",
+        "data/processed/literature/v26_signatures/Potassium5.tsv",
+        "data/processed/literature/v26_signatures/Primary913.tsv",
+        "data/processed/literature/v26_signatures/Primary_tested_universe.tsv",
+        "data/processed/literature/v26_signatures/Proteasome29.tsv",
+        "results/expression/GSE221156/primary_DESeq2_edgeR.tsv",
+        "data/raw/GSE221156/beta_cells.h5ad",
+        "data/processed/GSE221156/beta_pseudobulk_counts.tsv.gz",
+        "metadata/GSE221156_beta_pseudobulk_samples.tsv",
+        "metadata/GSE221156_beta_gene_annotations.tsv",
+        "results/expression/GSE221156/primary_samples.tsv",
+        "scripts/robustness/audit_center_metadata.py",
+        "scripts/robustness/check_center_design.R",
+        "scripts/robustness/center_sensitivity.R",
+        "scripts/robustness/audit_center_sensitivity.py"
+      ],
+      "reference_outputs": [
+        "results/robustness/GSE221156/center_feasibility/donor_metadata.tsv",
+        "results/robustness/GSE221156/center_feasibility/donor_metadata_conflicts.tsv",
+        "results/robustness/GSE221156/center_feasibility/metadata_completeness.tsv",
+        "results/robustness/GSE221156/center_feasibility/Center_by_disease.tsv",
+        "results/robustness/GSE221156/center_feasibility/self_reported_ethnicity_by_disease.tsv",
+        "results/robustness/GSE221156/center_feasibility/sex_by_disease.tsv",
+        "results/robustness/GSE221156/center_feasibility/assay_values_by_disease.tsv",
+        "results/robustness/GSE221156/center_feasibility/metadata_validation.json",
+        "results/robustness/GSE221156/center_feasibility/center_design_feasibility.tsv",
+        "results/robustness/GSE221156/center_sensitivity/common_tested_genes.tsv",
+        "results/robustness/GSE221156/center_sensitivity/filter_audit.tsv",
+        "results/robustness/GSE221156/center_sensitivity/M0_CC_DE.tsv",
+        "results/robustness/GSE221156/center_sensitivity/M0_CC_vs_M2_CENTER.tsv",
+        "results/robustness/GSE221156/center_sensitivity/M1_CC_DE.tsv",
+        "results/robustness/GSE221156/center_sensitivity/M1_CC_vs_M3_CENTER_BMI.tsv",
+        "results/robustness/GSE221156/center_sensitivity/M2_CENTER_DE.tsv",
+        "results/robustness/GSE221156/center_sensitivity/M3_CENTER_BMI_DE.tsv",
+        "results/robustness/GSE221156/center_sensitivity/signature_stability.tsv",
+        "results/robustness/GSE221156/center_sensitivity/sessionInfo.txt",
+        "results/robustness/GSE221156/center_final_audit/direction_reversals.tsv",
+        "results/robustness/GSE221156/center_final_audit/model_validation.tsv",
+        "results/robustness/GSE221156/center_final_audit/potassium_center_significant.tsv",
+        "results/robustness/GSE221156/center_final_audit/potassium_proteasome_candidates.tsv",
+        "results/robustness/GSE221156/center_final_audit/signature_effect_summary.tsv",
+        "results/robustness/GSE221156/center_final_audit/signature_gene_level_audit.tsv",
+        "results/robustness/GSE221156/center_final_audit/center_validation_gate.json"
+      ],
+      "extra_outputs": [
+        "results/robustness/GSE221156/center_feasibility/donor_identifier_mapping.tsv",
+        "results/robustness/GSE221156/center_feasibility/primary_joined_metadata.tsv",
+        "results/robustness/GSE221156/center_feasibility/primary_center_disease.tsv",
+        "results/robustness/GSE221156/center_feasibility/design_sessionInfo.txt"
+      ],
+      "memory_mb": 10000
+    },
+    "sex": {
+      "commands": [
+        [
+          "Rscript",
+          "scripts/validation/audit_GSE153855_sex_markers.R"
+        ],
+        [
+          "python",
+          "scripts/validation/classify_GSE153855_sex_patterns.py"
+        ],
+        [
+          "Rscript",
+          "scripts/validation/sex_sensitivity_GSE153855.R"
+        ]
+      ],
+      "inputs": [
+        "data/raw/validation/GSE153855/GSE153855_Cell_annotation.txt.gz",
+        "data/raw/validation/GSE153855/GSE153855_Expression_counts_HQ_allsamples.txt.gz",
+        "results/validation/common_gene/GSE153855_primary.rds",
+        "results/validation/GSE153855/replication_scores.tsv",
+        "scripts/validation/audit_GSE153855_sex_markers.R",
+        "scripts/validation/classify_GSE153855_sex_patterns.py",
+        "scripts/validation/sex_sensitivity_GSE153855.R"
+      ],
+      "reference_outputs": [
+        "reports/reproducibility/GSE153855_sex_audit/sex_marker_evidence.tsv",
+        "reports/reproducibility/GSE153855_sex_audit/inferred_donor_sex_patterns.tsv",
+        "results/validation/GSE153855_sex_sensitivity/score_model_comparison.tsv",
+        "results/validation/GSE153855_sex_sensitivity/original_score_reproduction.tsv",
+        "results/validation/GSE153855_sex_sensitivity/donor_scores.tsv",
+        "results/validation/GSE153855_sex_sensitivity/design_feasibility.tsv",
+        "results/validation/GSE153855_sex_sensitivity/sessionInfo.txt"
+      ],
+      "extra_outputs": [],
+      "memory_mb": 8000
+    }
+  }
+}

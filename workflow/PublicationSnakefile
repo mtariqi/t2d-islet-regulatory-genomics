@@ -1,0 +1,8 @@
+# Frozen-input entry point; no original output producers are declared here.
+configfile: "config/snakemake.yaml"
+
+rule all:
+    input:
+        "reports/reproducibility/v26_final_publication_computational_gate.json"
+
+include: "rules/publication_v26.smk"

@@ -1,0 +1,263 @@
+{
+  "branch": "center",
+  "passed": true,
+  "rtol": 1e-06,
+  "atol": 1e-08,
+  "file_results": {
+    "results/robustness/GSE221156/center_feasibility/donor_metadata.tsv": {
+      "reference_sha256": "d6d212addac1fd8feb7cc82034535d6689401d0b953eacbb0b1123e6ec44e3ab",
+      "regenerated_sha256": "d6d212addac1fd8feb7cc82034535d6689401d0b953eacbb0b1123e6ec44e3ab",
+      "byte_identical": true,
+      "rows": 48,
+      "columns": 23,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_feasibility/donor_metadata_conflicts.tsv": {
+      "reference_sha256": "d140dfe051b7b7f5ce6119c19d8d3a37863eecaec7b5578c5534eef43d6a54b0",
+      "regenerated_sha256": "d140dfe051b7b7f5ce6119c19d8d3a37863eecaec7b5578c5534eef43d6a54b0",
+      "byte_identical": true,
+      "rows": 0,
+      "columns": 4,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_feasibility/metadata_completeness.tsv": {
+      "reference_sha256": "1e3019d6101b20fba14d7cc7a96b4e1c3374d87d23054795d869084b9ed994cc",
+      "regenerated_sha256": "1e3019d6101b20fba14d7cc7a96b4e1c3374d87d23054795d869084b9ed994cc",
+      "byte_identical": true,
+      "rows": 6,
+      "columns": 6,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_feasibility/Center_by_disease.tsv": {
+      "reference_sha256": "6ceea478e6db8b3a40ef14ceb3cd6e387f5c393d12282b84752d90b5e518678d",
+      "regenerated_sha256": "6ceea478e6db8b3a40ef14ceb3cd6e387f5c393d12282b84752d90b5e518678d",
+      "byte_identical": true,
+      "rows": 7,
+      "columns": 5,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_feasibility/self_reported_ethnicity_by_disease.tsv": {
+      "reference_sha256": "c2b4b1bbf99298c0002471b4f5c077d028a77458e51417af2b5b5a2f5c31b046",
+      "regenerated_sha256": "c2b4b1bbf99298c0002471b4f5c077d028a77458e51417af2b5b5a2f5c31b046",
+      "byte_identical": true,
+      "rows": 4,
+      "columns": 5,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_feasibility/sex_by_disease.tsv": {
+      "reference_sha256": "a272591f2de03371c3a4a080ca2877dc89c811b2317b04d6c058fb16ff584117",
+      "regenerated_sha256": "a272591f2de03371c3a4a080ca2877dc89c811b2317b04d6c058fb16ff584117",
+      "byte_identical": true,
+      "rows": 3,
+      "columns": 5,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_feasibility/assay_values_by_disease.tsv": {
+      "reference_sha256": "9218a4a02aae23ab4bf21e9bdc2392e8a18e39bf5a583f4df98c678007775728",
+      "regenerated_sha256": "9218a4a02aae23ab4bf21e9bdc2392e8a18e39bf5a583f4df98c678007775728",
+      "byte_identical": true,
+      "rows": 3,
+      "columns": 5,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_feasibility/metadata_validation.json": {
+      "reference_sha256": "f9b1a193d10cbe90d39065648df3839afd6de9a96980f8d1d244610c72f5f221",
+      "regenerated_sha256": "f9b1a193d10cbe90d39065648df3839afd6de9a96980f8d1d244610c72f5f221",
+      "byte_identical": true,
+      "comparison": "json_pass"
+    },
+    "results/robustness/GSE221156/center_feasibility/center_design_feasibility.tsv": {
+      "reference_sha256": "fa9da57df95c676736ff3dd21cd643bad613d6610b5c0d570b401d77c8fe9f82",
+      "regenerated_sha256": "fa9da57df95c676736ff3dd21cd643bad613d6610b5c0d570b401d77c8fe9f82",
+      "byte_identical": true,
+      "rows": 8,
+      "columns": 14,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_sensitivity/common_tested_genes.tsv": {
+      "reference_sha256": "d07257351c633182dc243b4d2d43030bacffc038e34bc735f58596fbe53b5cb1",
+      "regenerated_sha256": "d07257351c633182dc243b4d2d43030bacffc038e34bc735f58596fbe53b5cb1",
+      "byte_identical": true,
+      "rows": 17264,
+      "columns": 1,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_sensitivity/filter_audit.tsv": {
+      "reference_sha256": "4909e69febb7b454e6d34f7afbf5ecf6ccd193f8860d18bb8c430d53b2e8243a",
+      "regenerated_sha256": "4909e69febb7b454e6d34f7afbf5ecf6ccd193f8860d18bb8c430d53b2e8243a",
+      "byte_identical": true,
+      "rows": 4,
+      "columns": 2,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_sensitivity/M0_CC_DE.tsv": {
+      "reference_sha256": "263b5556f9e3f5f22c77dbf7570e00d74cbcad39deb6479b952097bfd8438322",
+      "regenerated_sha256": "263b5556f9e3f5f22c77dbf7570e00d74cbcad39deb6479b952097bfd8438322",
+      "byte_identical": true,
+      "rows": 17264,
+      "columns": 11,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_sensitivity/M0_CC_vs_M2_CENTER.tsv": {
+      "reference_sha256": "ed9a59569d5a2dcf9f416b410dc5ea792f675f53ab58bc61cf0551dfa68f989c",
+      "regenerated_sha256": "ed9a59569d5a2dcf9f416b410dc5ea792f675f53ab58bc61cf0551dfa68f989c",
+      "byte_identical": true,
+      "rows": 17264,
+      "columns": 12,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_sensitivity/M1_CC_DE.tsv": {
+      "reference_sha256": "b6d020ba4fd61ff72e71dbeac80bb6527bdbd5b22e9688f5828c5c4d7b1c6ef7",
+      "regenerated_sha256": "b6d020ba4fd61ff72e71dbeac80bb6527bdbd5b22e9688f5828c5c4d7b1c6ef7",
+      "byte_identical": true,
+      "rows": 17264,
+      "columns": 11,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_sensitivity/M1_CC_vs_M3_CENTER_BMI.tsv": {
+      "reference_sha256": "aee8fb26bf28ef7320f8a71ee3ff1f41f2ef3d937e3f704a4361297c59d61078",
+      "regenerated_sha256": "aee8fb26bf28ef7320f8a71ee3ff1f41f2ef3d937e3f704a4361297c59d61078",
+      "byte_identical": true,
+      "rows": 17264,
+      "columns": 12,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_sensitivity/M2_CENTER_DE.tsv": {
+      "reference_sha256": "cb7220c55c1181100d6d0c5661ba93d2583e214bf118a16cdffd3951b1808871",
+      "regenerated_sha256": "cb7220c55c1181100d6d0c5661ba93d2583e214bf118a16cdffd3951b1808871",
+      "byte_identical": true,
+      "rows": 17264,
+      "columns": 11,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_sensitivity/M3_CENTER_BMI_DE.tsv": {
+      "reference_sha256": "9726dbdce86fbfb8469220789b8f80bc7c4ca468da0b712186681a6c2c7f25c3",
+      "regenerated_sha256": "9726dbdce86fbfb8469220789b8f80bc7c4ca468da0b712186681a6c2c7f25c3",
+      "byte_identical": true,
+      "rows": 17264,
+      "columns": 11,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_sensitivity/signature_stability.tsv": {
+      "reference_sha256": "630acc53e465e928b58dcc8cde6a097633fae53c6eaaf1cd90cc9ab771953c34",
+      "regenerated_sha256": "630acc53e465e928b58dcc8cde6a097633fae53c6eaaf1cd90cc9ab771953c34",
+      "byte_identical": true,
+      "rows": 10,
+      "columns": 10,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_sensitivity/sessionInfo.txt": {
+      "reference_sha256": "e2923970ba660a3d0480af79f4869ff02921333d762cfbcaa5de7cc57709b89e",
+      "regenerated_sha256": "e2923970ba660a3d0480af79f4869ff02921333d762cfbcaa5de7cc57709b89e",
+      "byte_identical": true,
+      "comparison": "environment_recorded_not_required_identical"
+    },
+    "results/robustness/GSE221156/center_final_audit/direction_reversals.tsv": {
+      "reference_sha256": "5bf97e4798f038a6490a6405b518e40033e596542331d0663d8bf34504d48d38",
+      "regenerated_sha256": "5bf97e4798f038a6490a6405b518e40033e596542331d0663d8bf34504d48d38",
+      "byte_identical": true,
+      "rows": 2,
+      "columns": 15,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_final_audit/model_validation.tsv": {
+      "reference_sha256": "460938d732ad78a12289401abbb8944b2f1fafcd01a5577b81afbebee9443a80",
+      "regenerated_sha256": "460938d732ad78a12289401abbb8944b2f1fafcd01a5577b81afbebee9443a80",
+      "byte_identical": true,
+      "rows": 4,
+      "columns": 5,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_final_audit/potassium_center_significant.tsv": {
+      "reference_sha256": "52cdaa596af6949aa61835f27bcf0ba35a9365314ba50d82e6fceeb8500af79b",
+      "regenerated_sha256": "52cdaa596af6949aa61835f27bcf0ba35a9365314ba50d82e6fceeb8500af79b",
+      "byte_identical": true,
+      "rows": 2,
+      "columns": 16,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_final_audit/potassium_proteasome_candidates.tsv": {
+      "reference_sha256": "c00a56dad66bac699eeb703a665f08ce672a4f57fd8e7a3ebc8acb6a2502c064",
+      "regenerated_sha256": "c00a56dad66bac699eeb703a665f08ce672a4f57fd8e7a3ebc8acb6a2502c064",
+      "byte_identical": true,
+      "rows": 170,
+      "columns": 16,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_final_audit/signature_effect_summary.tsv": {
+      "reference_sha256": "78fc1f9782b8b80fab9759b672b7bfb7f6f693949007594c330bb17ae8031cb4",
+      "regenerated_sha256": "78fc1f9782b8b80fab9759b672b7bfb7f6f693949007594c330bb17ae8031cb4",
+      "byte_identical": true,
+      "rows": 60,
+      "columns": 17,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_final_audit/signature_gene_level_audit.tsv": {
+      "reference_sha256": "7c0dae379712f709f3266f316923c71fe86ede91f3b406c85edf7953a901ca63",
+      "regenerated_sha256": "7c0dae379712f709f3266f316923c71fe86ede91f3b406c85edf7953a901ca63",
+      "byte_identical": true,
+      "rows": 18132,
+      "columns": 15,
+      "comparison": "table_pass"
+    },
+    "results/robustness/GSE221156/center_final_audit/center_validation_gate.json": {
+      "reference_sha256": "19f6d562b723248c448b768f0015d58740259b3c13737f56419f2fbf35a06649",
+      "regenerated_sha256": "19f6d562b723248c448b768f0015d58740259b3c13737f56419f2fbf35a06649",
+      "byte_identical": true,
+      "comparison": "json_pass"
+    },
+    "results/robustness/GSE221156/center_feasibility/donor_identifier_mapping.tsv": {
+      "reference_sha256": "95aa6abf76888d67b532b1aaccc5f2cb4ed8d937ef01be6cb5dea867129582bf",
+      "regenerated_sha256": "95aa6abf76888d67b532b1aaccc5f2cb4ed8d937ef01be6cb5dea867129582bf",
+      "byte_identical": true,
+      "rows": 2,
+      "columns": 3,
+      "comparison": "table_pass",
+      "reference_not_checkpoint_anchored": true
+    },
+    "results/robustness/GSE221156/center_feasibility/primary_joined_metadata.tsv": {
+      "reference_sha256": "181a0db9440aec6d6a70fb641a1372ee71cd8a7850e664403bf2fd97f63253de",
+      "regenerated_sha256": "181a0db9440aec6d6a70fb641a1372ee71cd8a7850e664403bf2fd97f63253de",
+      "byte_identical": true,
+      "rows": 34,
+      "columns": 20,
+      "comparison": "table_pass",
+      "reference_not_checkpoint_anchored": true
+    },
+    "results/robustness/GSE221156/center_feasibility/primary_center_disease.tsv": {
+      "reference_sha256": "da7df87073f5d7c1a46c0fbd74021e7e2e65ad83627b223545bdaa795a4bee51",
+      "regenerated_sha256": "da7df87073f5d7c1a46c0fbd74021e7e2e65ad83627b223545bdaa795a4bee51",
+      "byte_identical": true,
+      "rows": 10,
+      "columns": 3,
+      "comparison": "table_pass",
+      "reference_not_checkpoint_anchored": true
+    },
+    "results/robustness/GSE221156/center_feasibility/design_sessionInfo.txt": {
+      "reference_sha256": "20c0840fec2561feeab9cb0b09b31fd4054ee1d828d28c8d1b513291213faf05",
+      "regenerated_sha256": "20c0840fec2561feeab9cb0b09b31fd4054ee1d828d28c8d1b513291213faf05",
+      "byte_identical": true,
+      "comparison": "environment_recorded_not_required_identical",
+      "reference_not_checkpoint_anchored": true
+    }
+  },
+  "input_sha256": {
+    "data/processed/literature/v26_signatures/Core279.tsv": "1286282b5ea544f17bd2122ae7787e4f011c043d27d4fe22f41d3efefe2969ec",
+    "data/processed/literature/v26_signatures/Core285.tsv": "0968c957d3b23778d47cf07c6445eba34a433e8b236e984fc0232590864b6b4d",
+    "data/processed/literature/v26_signatures/Potassium5.tsv": "45577fbd07bb3634a8a339858c870260200dbfc03aeef81a13a2743e22ddd0ef",
+    "data/processed/literature/v26_signatures/Primary913.tsv": "6ba821a5673a3df8c40d5f9f2bca3bafb95e9715dcb62f7c8f8ae3747bebe87e",
+    "data/processed/literature/v26_signatures/Primary_tested_universe.tsv": "82003e4ec7dbc09e54cea7f1283394f84b331d0c80cd80be01c79e9d2468dc24",
+    "data/processed/literature/v26_signatures/Proteasome29.tsv": "66b2d8390d6866541d56dd71222b0535f8b871ce2c1e4ceee75615dc30ac6dde",
+    "results/expression/GSE221156/primary_DESeq2_edgeR.tsv": "d807716f702404a3519aeabf17efca34b3be66a844fb268e51932f9881938946",
+    "data/raw/GSE221156/beta_cells.h5ad": "c0d7e00dc1bf91fb7682413730f7b6cec43dfb5a5d977c7bc3b517197adda39a",
+    "data/processed/GSE221156/beta_pseudobulk_counts.tsv.gz": "2c919078638d4d1d34acae31fecc5157f61d964d9336b186adb62faaa29eebbe",
+    "metadata/GSE221156_beta_pseudobulk_samples.tsv": "f6abda5eb4f6171791f9cead79adedb3c8441b649b2456c174204431d0d4a0a4",
+    "metadata/GSE221156_beta_gene_annotations.tsv": "f83bb2c9f18f1c8c5607d6822344596f50449493ca13fb0286deda0465516b26",
+    "results/expression/GSE221156/primary_samples.tsv": "ee89981ce57eed13f0b84e9887cffc270b8b7ccc6ad09f08860d088138803683",
+    "scripts/robustness/audit_center_metadata.py": "05c1f9dd3d1ef2d7df9a448859bfeba2588fe67224943f5454538630437a2873",
+    "scripts/robustness/check_center_design.R": "d38d0fcefbcb4ee6e3ba032684e561b4044c04fc9e0072b1c551bef3ce08e4fb",
+    "scripts/robustness/center_sensitivity.R": "e1e6dffa2adad65ff7002aae10fc52b5714e5eee4fc884e22e9146581ef9a14e",
+    "scripts/robustness/audit_center_sensitivity.py": "7b548a805d659cacf6eabf26cb02bbf9fe7a1cd9b3c677e3f3fc1c21b1789e79"
+  },
+  "original_outputs_overwritten": false
+}

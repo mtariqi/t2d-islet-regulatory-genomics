@@ -27,7 +27,7 @@
 # (genes not strictly supported). If earlier versions exist, they are compared first
 # and kept as *.previous.tsv.
 
-core_path    <- "metadata/GSE221156_expression/core_supported_genes.tsv"
+core_path    <- "results/expression/GSE221156/robustness/core_supported_genes.tsv"
 summary_path <- "results/influence/GSE221156/gene_influence_summary.tsv"
 out_dir      <- "results/influence/GSE221156"
 retention_threshold <- 0.90

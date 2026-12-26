@@ -1,0 +1,72 @@
+{
+  "branch": "sex",
+  "passed": true,
+  "rtol": 1e-06,
+  "atol": 1e-08,
+  "file_results": {
+    "reports/reproducibility/GSE153855_sex_audit/sex_marker_evidence.tsv": {
+      "reference_sha256": "5005ea07a0dc0381266c8aa60a42f52201d14aca92c074a8758b351649012aa2",
+      "regenerated_sha256": "5005ea07a0dc0381266c8aa60a42f52201d14aca92c074a8758b351649012aa2",
+      "byte_identical": true,
+      "rows": 77,
+      "columns": 5,
+      "comparison": "table_pass"
+    },
+    "reports/reproducibility/GSE153855_sex_audit/inferred_donor_sex_patterns.tsv": {
+      "reference_sha256": "34d519df63b8ae35d2e0eb0ca92401f66773a938e3b16a188f3ac947d1f05d3b",
+      "regenerated_sha256": "34d519df63b8ae35d2e0eb0ca92401f66773a938e3b16a188f3ac947d1f05d3b",
+      "byte_identical": true,
+      "rows": 11,
+      "columns": 7,
+      "comparison": "table_pass"
+    },
+    "results/validation/GSE153855_sex_sensitivity/score_model_comparison.tsv": {
+      "reference_sha256": "8b9a71b4a3b3604531bfab20feb0f025809afb979d70fcb7becd67b518bc1b9f",
+      "regenerated_sha256": "8b9a71b4a3b3604531bfab20feb0f025809afb979d70fcb7becd67b518bc1b9f",
+      "byte_identical": true,
+      "rows": 6,
+      "columns": 13,
+      "comparison": "table_pass"
+    },
+    "results/validation/GSE153855_sex_sensitivity/original_score_reproduction.tsv": {
+      "reference_sha256": "353782b909302c187016c0f853aa6d43b168654f1ed34ad97f9447531ce62baa",
+      "regenerated_sha256": "353782b909302c187016c0f853aa6d43b168654f1ed34ad97f9447531ce62baa",
+      "byte_identical": true,
+      "rows": 3,
+      "columns": 3,
+      "comparison": "table_pass"
+    },
+    "results/validation/GSE153855_sex_sensitivity/donor_scores.tsv": {
+      "reference_sha256": "38f7babadd9daf97dee2506b83b8c792c892b7718b68bd63a26df2d7b5019e40",
+      "regenerated_sha256": "38f7babadd9daf97dee2506b83b8c792c892b7718b68bd63a26df2d7b5019e40",
+      "byte_identical": true,
+      "rows": 10,
+      "columns": 6,
+      "comparison": "table_pass"
+    },
+    "results/validation/GSE153855_sex_sensitivity/design_feasibility.tsv": {
+      "reference_sha256": "00a992f5532b597fa7b463d8d2fcc8d4b312dd29d9e4afb9c958d4d2f75c0042",
+      "regenerated_sha256": "00a992f5532b597fa7b463d8d2fcc8d4b312dd29d9e4afb9c958d4d2f75c0042",
+      "byte_identical": true,
+      "rows": 1,
+      "columns": 7,
+      "comparison": "table_pass"
+    },
+    "results/validation/GSE153855_sex_sensitivity/sessionInfo.txt": {
+      "reference_sha256": "20c0840fec2561feeab9cb0b09b31fd4054ee1d828d28c8d1b513291213faf05",
+      "regenerated_sha256": "20c0840fec2561feeab9cb0b09b31fd4054ee1d828d28c8d1b513291213faf05",
+      "byte_identical": true,
+      "comparison": "environment_recorded_not_required_identical"
+    }
+  },
+  "input_sha256": {
+    "data/raw/validation/GSE153855/GSE153855_Cell_annotation.txt.gz": "92881e630b66cc9903f938f6ff4ee5a2e21024ed7cb3ab472f6f16721b429fec",
+    "data/raw/validation/GSE153855/GSE153855_Expression_counts_HQ_allsamples.txt.gz": "096a95fa470b58d853ad6ad01f9ec9506f9be8d4bcd1f761a45b380674d1e119",
+    "results/validation/common_gene/GSE153855_primary.rds": "c75ab9093c188a392adebbcf577c8120e51e564a555ca935d380afc0bd141614",
+    "results/validation/GSE153855/replication_scores.tsv": "b99b9837036dd4d9cc4e52e482650ecf42208aaff7f82d7df0c23677db02f1b7",
+    "scripts/validation/audit_GSE153855_sex_markers.R": "82e47152f1eb3de298c9ce5b86f4c2bc92a66a7258ba7814feb1634e6fed0e43",
+    "scripts/validation/classify_GSE153855_sex_patterns.py": "8ea4aef37840585eb89c6dd9ea077b490d1de069b9cd4f3a6420aa9d631c1e5f",
+    "scripts/validation/sex_sensitivity_GSE153855.R": "ed8fde38b9eeeb43954cadc483926cedea766b49a81d411fefdcf10affd7bca2"
+  },
+  "original_outputs_overwritten": false
+}

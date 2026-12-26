@@ -4,7 +4,7 @@ Donor-level human pancreatic beta-cell transcriptomics in type 2 diabetes (T2D).
 
 **Maintainer:** Md Tariqul Islam, Northeastern University · [ORCID](https://orcid.org/0009-0009-6545-8040)
 
-**Publication integration status — December 25, 2026:** The V26 source integration and author-header improvements have been merged into `main`. The research team completed numerical and scientific checks in its local research workspace; this repository incorporates the available source archive and figure-script corrections. The final laptop-verified publication workflow still requires reconciliation; this is not yet a fully regenerated publication release. See [integration status and reproducibility checklist](docs/publication_v26_integration.md). The [v1.0.1 release](https://github.com/mtariqi/t2d-islet-regulatory-genomics/releases/tag/v1.0.1) is a historical archive and must not be cited as containing the subsequent V26 changes.
+**Publication integration status — December 26, 2026:** V26 sources, including the final laptop-verified publication-specific Snakemake runner and specification, are synchronized. The supplied laptop checkpoint verifies 105 frozen files and reports successful comparison of 62 regenerated outputs across literature, center and exploratory inferred-sex branches. The archived evidence and exact-source overlay are described in the [reproduction guide](docs/publication_v26_integration.md). These are verified archived records, not a new end-to-end execution of this GitHub checkout. The [v1.0.1 release](https://github.com/mtariqi/t2d-islet-regulatory-genomics/releases/tag/v1.0.1) is historical; cite the exact release used.
 
 ## Research objective
 
@@ -119,7 +119,9 @@ t2d-islet-regulatory-genomics/
 ├── metadata/                            # Data manifests and analysis metadata
 ├── reports/
 │   ├── literature/                       # Signature and literature provenance
-│   └── reproducibility/checkpoints/      # Historical verification references
+│   └── reproducibility/
+│       ├── checkpoints/                 # Frozen verification references
+│       └── publication_v26_evidence/    # Archived laptop gates and source checksums
 ├── scripts/
 │   ├── build_beta_pseudobulk.py
 │   ├── compare_beta_DE_methods.R
@@ -137,6 +139,9 @@ t2d-islet-regulatory-genomics/
 ├── tools/                                # Repository maintenance utilities
 ├── workflow/
 │   ├── Snakefile                         # Main Snakemake entry point
+│   ├── PublicationSnakefile              # Frozen-input publication regeneration
+│   ├── publication_v26_spec.json          # Publication branch inputs and outputs
+│   ├── frozen_v26/                       # Exact-source overlay for historical checksums
 │   ├── profiles/local/
 │   │   └── config.yaml                   # Local-execution settings
 │   ├── rules/
@@ -144,7 +149,8 @@ t2d-islet-regulatory-genomics/
 │   │   ├── science.smk                   # Discovery, enrichment, scores and figures
 │   │   ├── external_validation.smk       # GSE153855 source verification
 │   │   ├── statistical_validation.smk    # Statistical and pooling checks
-│   │   └── v26_validation.smk            # Additional sensitivities and validation gate
+│   │   ├── v26_validation.smk            # Additional sensitivities and validation gate
+│   │   └── publication_v26.smk           # Frozen-input regeneration and final gate
 │   └── scripts/                          # Computational audit and gate scripts
 ├── .gitignore
 ├── CITATION.cff                          # Author, ORCID and software citation
@@ -168,6 +174,8 @@ t2d-islet-regulatory-genomics/
 | `scripts/figures/` | Static manuscript and supplement figure scripts |
 | `figures/readme/` | Static aggregate research figures and provenance checksums |
 | `workflow/Snakefile` | Snakemake workflow from the supplied research-source archive |
+| `workflow/PublicationSnakefile` | Isolated literature, center and inferred-sex regeneration against frozen references |
+| `reports/reproducibility/publication_v26_evidence/` | Archived laptop verification records and source synchronization manifest |
 | `docs/` | Analysis plans, deviations, integration status and limitations |
 
 ## Snakemake workflow architecture
@@ -216,12 +224,12 @@ flowchart TD
     Figures --> ModuleBMI["Proteasome module BMI sensitivity"]
     Pathways --> ModuleBMI
     ModuleBMI --> Gate
-    Gate -.-> Final["Final publication-specific regeneration and verification: synchronization pending"]
+    Gate -.-> Final["Frozen-input publication regeneration: archived local verification"]
     Local["Locally verified literature, center and inferred-sex branches"] -.-> Final
     Forest -.-> Final
 ```
 
-The main entry point is [`workflow/Snakefile`](workflow/Snakefile), which includes the five rule modules shown above. The dashed portion describes the final publication integration still to be reconciled from the validated research laptop, **not** a claim that those additional branches currently regenerate end to end from `main`. GitHub Actions validates source syntax and frozen signatures; the data-dependent scientific gates require the original inputs.
+The main entry point is [`workflow/Snakefile`](workflow/Snakefile), which includes the five rule modules shown above. The dashed portion represents the separate [publication workflow](workflow/PublicationSnakefile), now synchronized from the validated research laptop. Its archived reports record a local pass; a fresh data-dependent reproduction requires the exact source overlay and original inputs/reference outputs. GitHub Actions validates source syntax and frozen signatures, not the full scientific analysis.
 
 ## Reproduction
 
@@ -240,7 +248,11 @@ sha256sum -c reports/literature/v26_signatures.sha256
 snakemake --snakefile workflow/Snakefile --workflow-profile workflow/profiles/local --cores 6 --dry-run
 ```
 
-A complete dry run requires the local source data and manifests. The final publication-specific regeneration gate must be synced from the validated local publication checkout before `main` is promoted to a fully verified publication release.
+A complete dry run requires the local source data and manifests. The separate publication workflow uses frozen inputs and reference results, rather than regenerating their upstream producers. See the [exact-source reproduction guide](docs/publication_v26_integration.md) for the overlay, required inputs, archived gates, and fresh-run instructions. The source synchronization can be verified without private inputs using:
+
+```bash
+sha256sum -c reports/reproducibility/publication_v26_evidence/publication_source_sync.sha256
+```
 
 ## Reproducibility and data policy
 

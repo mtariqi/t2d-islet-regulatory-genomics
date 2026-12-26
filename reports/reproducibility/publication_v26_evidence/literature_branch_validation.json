@@ -1,0 +1,217 @@
+{
+  "branch": "literature",
+  "passed": true,
+  "rtol": 1e-06,
+  "atol": 1e-08,
+  "file_results": {
+    "results/literature/gene_overlap/bandesh_ambiguous_records.tsv": {
+      "reference_sha256": "5c77d9268ceb007327bcc9ec8ebc6dc576009ae83ecbde621f2c4b3fdebf631e",
+      "regenerated_sha256": "5c77d9268ceb007327bcc9ec8ebc6dc576009ae83ecbde621f2c4b3fdebf631e",
+      "byte_identical": true,
+      "rows": 118,
+      "columns": 8,
+      "comparison": "table_pass"
+    },
+    "results/literature/gene_overlap/bandesh_ensembl_overlap_summary.tsv": {
+      "reference_sha256": "706a701cf17a31a582bdb3ca84f422ecb2e5f38559990b6c5dd7d38e9fde97d8",
+      "regenerated_sha256": "706a701cf17a31a582bdb3ca84f422ecb2e5f38559990b6c5dd7d38e9fde97d8",
+      "byte_identical": true,
+      "rows": 5,
+      "columns": 17,
+      "comparison": "table_pass"
+    },
+    "results/literature/gene_overlap/bandesh_unambiguous.tsv": {
+      "reference_sha256": "5c9d0ba2348142763f6eb9873772aeb61e74357c85ec4ab6e71adda75964caeb",
+      "regenerated_sha256": "5c9d0ba2348142763f6eb9873772aeb61e74357c85ec4ab6e71adda75964caeb",
+      "byte_identical": true,
+      "rows": 22374,
+      "columns": 8,
+      "comparison": "table_pass"
+    },
+    "results/literature/gene_overlap/Core279_vs_Bandesh.tsv": {
+      "reference_sha256": "0c0a73593abc4f0c56a0c62891bbbcafb350e7920f440c4bff1086e5630033c8",
+      "regenerated_sha256": "0c0a73593abc4f0c56a0c62891bbbcafb350e7920f440c4bff1086e5630033c8",
+      "byte_identical": true,
+      "rows": 279,
+      "columns": 9,
+      "comparison": "table_pass"
+    },
+    "results/literature/gene_overlap/Core285_vs_Bandesh.tsv": {
+      "reference_sha256": "c5367c35703c50d15b81444d38d3f0fa55ef17c8a9f3852439ced1baf586411d",
+      "regenerated_sha256": "c5367c35703c50d15b81444d38d3f0fa55ef17c8a9f3852439ced1baf586411d",
+      "byte_identical": true,
+      "rows": 285,
+      "columns": 9,
+      "comparison": "table_pass"
+    },
+    "results/literature/gene_overlap/Potassium5_vs_Bandesh.tsv": {
+      "reference_sha256": "2d073feb600b85ca010eabbd97fef9a37c95a5d3e4d453609362a09731f5a8e2",
+      "regenerated_sha256": "2d073feb600b85ca010eabbd97fef9a37c95a5d3e4d453609362a09731f5a8e2",
+      "byte_identical": true,
+      "rows": 5,
+      "columns": 9,
+      "comparison": "table_pass"
+    },
+    "results/literature/gene_overlap/Primary913_vs_Bandesh.tsv": {
+      "reference_sha256": "115c716d7926ca448bc921c311884463d5e90add1c81ed32d7c51a04525a2581",
+      "regenerated_sha256": "115c716d7926ca448bc921c311884463d5e90add1c81ed32d7c51a04525a2581",
+      "byte_identical": true,
+      "rows": 913,
+      "columns": 9,
+      "comparison": "table_pass"
+    },
+    "results/literature/gene_overlap/Proteasome29_vs_Bandesh.tsv": {
+      "reference_sha256": "478cab1a56c3179c0020f1295a7fef680749ee8e444a36eac9d2f655b170f8d0",
+      "regenerated_sha256": "478cab1a56c3179c0020f1295a7fef680749ee8e444a36eac9d2f655b170f8d0",
+      "byte_identical": true,
+      "rows": 29,
+      "columns": 9,
+      "comparison": "table_pass"
+    },
+    "results/literature/gene_overlap/bandesh_mapping_audit.json": {
+      "reference_sha256": "3b5a171552593a8c4013931ff4ace27fe85e82ecc1ea68a3bdaec22cd00916c4",
+      "regenerated_sha256": "3b5a171552593a8c4013931ff4ace27fe85e82ecc1ea68a3bdaec22cd00916c4",
+      "byte_identical": true,
+      "comparison": "json_pass"
+    },
+    "results/literature/gene_overlap/Core285_comparable_nonsignificant.tsv": {
+      "reference_sha256": "845e6a94928e4280f7fa9069ad595fde77e30f2350de7211ec98e6af33a4c274",
+      "regenerated_sha256": "845e6a94928e4280f7fa9069ad595fde77e30f2350de7211ec98e6af33a4c274",
+      "byte_identical": true,
+      "rows": 25,
+      "columns": 10,
+      "comparison": "table_pass"
+    },
+    "results/literature/gene_overlap/Core285_remaining_candidate_audit.tsv": {
+      "reference_sha256": "8fb3c910eb42f9e05e1b2c12ab829f72af5ed05036a29e0ba640aba22fc28c08",
+      "regenerated_sha256": "8fb3c910eb42f9e05e1b2c12ab829f72af5ed05036a29e0ba640aba22fc28c08",
+      "byte_identical": true,
+      "rows": 30,
+      "columns": 10,
+      "comparison": "table_pass"
+    },
+    "results/literature/yang2026/yang_candidate_overlap_details.tsv": {
+      "reference_sha256": "58c52237b972e1fc79fc35fcf8e64c1a841271ca0d350178245b33487a93a9b7",
+      "regenerated_sha256": "58c52237b972e1fc79fc35fcf8e64c1a841271ca0d350178245b33487a93a9b7",
+      "byte_identical": true,
+      "rows": 140,
+      "columns": 10,
+      "comparison": "table_pass"
+    },
+    "results/literature/yang2026/yang_candidate_overlap_summary.tsv": {
+      "reference_sha256": "0e4a135de112f9cb23de0ce0818e3c639afcd147db0621dd0e4d5ec3ba657396",
+      "regenerated_sha256": "0e4a135de112f9cb23de0ce0818e3c639afcd147db0621dd0e4d5ec3ba657396",
+      "byte_identical": true,
+      "rows": 15,
+      "columns": 8,
+      "comparison": "table_pass"
+    },
+    "results/literature/yang2026/yang_candidate_validation.json": {
+      "reference_sha256": "8aa3c80f63a10422d715e73032feb763f2f29349f336a2d8b7688d8bf80fc0db",
+      "regenerated_sha256": "8aa3c80f63a10422d715e73032feb763f2f29349f336a2d8b7688d8bf80fc0db",
+      "byte_identical": true,
+      "comparison": "json_pass"
+    },
+    "results/literature/chen_romero2026/candidate_overlap_details.tsv": {
+      "reference_sha256": "49aa8af57f897fdf39e1b7178c788f893e33b020e252ddc17baf2a193356e16d",
+      "regenerated_sha256": "49aa8af57f897fdf39e1b7178c788f893e33b020e252ddc17baf2a193356e16d",
+      "byte_identical": true,
+      "rows": 636,
+      "columns": 11,
+      "comparison": "table_pass"
+    },
+    "results/literature/chen_romero2026/candidate_overlap_summary.tsv": {
+      "reference_sha256": "69855aa87ec8ba087cfc6cd6f9dde481062cac06aca5b05ab94346815ec2a04a",
+      "regenerated_sha256": "69855aa87ec8ba087cfc6cd6f9dde481062cac06aca5b05ab94346815ec2a04a",
+      "byte_identical": true,
+      "rows": 60,
+      "columns": 12,
+      "comparison": "table_pass"
+    },
+    "results/literature/chen_romero2026/validation.json": {
+      "reference_sha256": "f35882b0a837ef52157c8bb21d7814fff7afe40971afb61dee8c30db051afd57",
+      "regenerated_sha256": "f35882b0a837ef52157c8bb21d7814fff7afe40971afb61dee8c30db051afd57",
+      "byte_identical": true,
+      "comparison": "json_pass"
+    },
+    "results/literature/cross_study/cross_study_gene_direction.tsv": {
+      "reference_sha256": "d00f780f58e5fab386ebc9cc8027ae13c1075b6eb0366953d39c4dc729a91859",
+      "regenerated_sha256": "d00f780f58e5fab386ebc9cc8027ae13c1075b6eb0366953d39c4dc729a91859",
+      "byte_identical": true,
+      "rows": 134,
+      "columns": 25,
+      "comparison": "table_pass"
+    },
+    "results/literature/cross_study/cross_study_overlap_summary.tsv": {
+      "reference_sha256": "f90ae24fb807b0da8c40dcd3a4b0e6e8c72f1f447a1d2c3990eb07aa489db9c1",
+      "regenerated_sha256": "f90ae24fb807b0da8c40dcd3a4b0e6e8c72f1f447a1d2c3990eb07aa489db9c1",
+      "byte_identical": true,
+      "rows": 65,
+      "columns": 14,
+      "comparison": "table_pass"
+    },
+    "results/literature/cross_study/cross_study_mapping_audit.tsv": {
+      "reference_sha256": "ee330651d55bf52f7e2985a755bcc6aa6a298e3bd8ade6cd31a4ce99604f4b2b",
+      "regenerated_sha256": "ee330651d55bf52f7e2985a755bcc6aa6a298e3bd8ade6cd31a4ce99604f4b2b",
+      "byte_identical": true,
+      "rows": 670,
+      "columns": 11,
+      "comparison": "table_pass"
+    },
+    "results/literature/cross_study/cross_study_mapping_changes.tsv": {
+      "reference_sha256": "282d672d590199530bf9a7864ad526a418d5865511a23b0fc73e4ebb80543bdc",
+      "regenerated_sha256": "282d672d590199530bf9a7864ad526a418d5865511a23b0fc73e4ebb80543bdc",
+      "byte_identical": true,
+      "rows": 0,
+      "columns": 11,
+      "comparison": "table_pass"
+    },
+    "results/literature/cross_study/cross_study_candidate_matrix.tsv": {
+      "reference_sha256": "d1247e7d6084cc1e35baf393b5e62c4b53eb4a9ed34064ec22f0d8d08aedb0e5",
+      "regenerated_sha256": "d1247e7d6084cc1e35baf393b5e62c4b53eb4a9ed34064ec22f0d8d08aedb0e5",
+      "byte_identical": true,
+      "rows": 82,
+      "columns": 18,
+      "comparison": "table_pass"
+    },
+    "results/literature/cross_study/cross_study_unique_direction_evidence.tsv": {
+      "reference_sha256": "d56879f75c16f114911980ae9b2ff9bfbd41859d7b52af5f9cd4bd796fb6feec",
+      "regenerated_sha256": "d56879f75c16f114911980ae9b2ff9bfbd41859d7b52af5f9cd4bd796fb6feec",
+      "byte_identical": true,
+      "rows": 11,
+      "columns": 25,
+      "comparison": "table_pass"
+    },
+    "results/literature/cross_study/literature_validation_gate.json": {
+      "reference_sha256": "28dc8721717cabcdf6c1b683f4d50243b324a1cc02b9c4b4131170e6ca97484c",
+      "regenerated_sha256": "28dc8721717cabcdf6c1b683f4d50243b324a1cc02b9c4b4131170e6ca97484c",
+      "byte_identical": true,
+      "comparison": "json_pass"
+    },
+    "results/literature/gene_overlap/Core285_absent_genes.tsv": {
+      "reference_sha256": "2ec8f5413c578ba41d9da8a398d21440257dcd8015fafec56d4caa60de3ae63d",
+      "regenerated_sha256": "2ec8f5413c578ba41d9da8a398d21440257dcd8015fafec56d4caa60de3ae63d",
+      "byte_identical": true,
+      "rows": 5,
+      "columns": 9,
+      "comparison": "table_pass",
+      "reference_not_checkpoint_anchored": true
+    }
+  },
+  "input_sha256": {
+    "data/processed/literature/v26_signatures/Core279.tsv": "1286282b5ea544f17bd2122ae7787e4f011c043d27d4fe22f41d3efefe2969ec",
+    "data/processed/literature/v26_signatures/Core285.tsv": "0968c957d3b23778d47cf07c6445eba34a433e8b236e984fc0232590864b6b4d",
+    "data/processed/literature/v26_signatures/Potassium5.tsv": "45577fbd07bb3634a8a339858c870260200dbfc03aeef81a13a2743e22ddd0ef",
+    "data/processed/literature/v26_signatures/Primary913.tsv": "6ba821a5673a3df8c40d5f9f2bca3bafb95e9715dcb62f7c8f8ae3747bebe87e",
+    "data/processed/literature/v26_signatures/Primary_tested_universe.tsv": "82003e4ec7dbc09e54cea7f1283394f84b331d0c80cd80be01c79e9d2468dc24",
+    "data/processed/literature/v26_signatures/Proteasome29.tsv": "66b2d8390d6866541d56dd71222b0535f8b871ce2c1e4ceee75615dc30ac6dde",
+    "data/external/bandesh2026_beta_T2DvsND_EV7.tsv": "bd4911c07269873ce15c01347cb6444bba5674cc59f5fff2be7a79bb0646fbbb",
+    "results/expression/GSE221156/primary_DESeq2_edgeR.tsv": "d807716f702404a3519aeabf17efca34b3be66a844fb268e51932f9881938946",
+    "scripts/literature/compare_bandesh.py": "294bb6edbd8b2473e744e324242e04154a44de4c281f31a14ccb508c58ff1c65",
+    "scripts/literature/compare_yang_candidates.py": "18551ac6d42831dcc5520318aa1c8858c3e6670398f4bfb6fcdd9076e8b27817",
+    "scripts/literature/compare_chen_romero.py": "87230aab46b9e67c0a1c638669a6b5539dadb9ed596031c327a22d252a226c65",
+    "scripts/literature/cross_study_direction_audit.py": "3c7b654aa866801373033eeb8ed0b2158abebf004a9384c8b3a7d29b2d0333a2",
+    "workflow/scripts/derive_bandesh_candidate_audit.py": "79c1f258038f91c7e46a2b8fd26751ca95160bb6963e4d11cabed9f4568dff3e"
+  },
+  "original_outputs_overwritten": false
+}

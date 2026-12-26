@@ -42,6 +42,7 @@ jobs:
           sha256sum -c config/gene_sets/prereg_v2.sha256
           sha256sum -c config/gene_sets/proteasome29.sha256
           sha256sum -c reports/literature/v26_signatures.sha256
+          sha256sum -c reports/reproducibility/publication_v26_evidence/publication_source_sync.sha256
 
   r-syntax:
     name: R script syntax

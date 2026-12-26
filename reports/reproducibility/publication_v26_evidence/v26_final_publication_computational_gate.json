@@ -1,0 +1,99 @@
+{
+  "pass_v26_final_publication_computational_gate": true,
+  "frozen": {
+    "pass_frozen_integrity": true,
+    "manifest_count": 16,
+    "unique_files_verified": 105,
+    "manifests": {
+      "reports/literature/v26_signatures.sha256": {
+        "entries": 6,
+        "sha256": "aea142e5696c17c3810d1e652e62db8c4a47a1d0b1618dddec06544ab163e572"
+      },
+      "config/gene_sets/prereg_v2.sha256": {
+        "entries": 2,
+        "sha256": "a40e1a4bf10a193a039fc3a09f253a7942447e060ea1b057ec6c83d847782e45"
+      },
+      "config/gene_sets/proteasome29.sha256": {
+        "entries": 1,
+        "sha256": "657d0b1152fe04292441ccb468213a9b662d13de8491d0a4103628ce0a24edd3"
+      },
+      "reports/reproducibility/checkpoints/bandesh_comparison_verified.sha256": {
+        "entries": 10,
+        "sha256": "b03c22c59a704ff98f225e1df3c771d4dda1e6b14d5d6b3dcfd1e898c9536fa9"
+      },
+      "reports/reproducibility/checkpoints/bandesh_candidate_audit.sha256": {
+        "entries": 2,
+        "sha256": "bf144f346679eb5ef4342a5ab8f3049b6a7112af9dea453112a5e401d16e6203"
+      },
+      "reports/reproducibility/checkpoints/yang_candidates_verified.sha256": {
+        "entries": 4,
+        "sha256": "f9e13479e93bbe4b57ec0f160c07acff78607bd408e7ced8b189e25ba6d5c4b2"
+      },
+      "reports/reproducibility/checkpoints/chen_romero_verified.sha256": {
+        "entries": 4,
+        "sha256": "d58abcd1c098657d05081005716a8d298b51c682429cb636b5fbed475c0e8ee6"
+      },
+      "reports/reproducibility/checkpoints/cross_study_verified.sha256": {
+        "entries": 9,
+        "sha256": "13a615851b4c966f7bfdead73a15abc9f697aa41a679545db0382b4a30d4209e"
+      },
+      "reports/reproducibility/checkpoints/center_metadata_verified.sha256": {
+        "entries": 9,
+        "sha256": "b39a27c6a63d67b644a2df5fba13dd8c6185c6869cbbfe4a5e7b642b2d0b7642"
+      },
+      "reports/reproducibility/checkpoints/center_sensitivity_verified.sha256": {
+        "entries": 21,
+        "sha256": "c4b1c74027c423612adf8919f0c83de85fdf5d4b3c7974537f5295d9c33011e6"
+      },
+      "reports/reproducibility/checkpoints/GSE153855_sex_sensitivity_verified.sha256": {
+        "entries": 8,
+        "sha256": "f1f0d7000a051fc817f1cd5979d998ee85c9e2a3482739c22c6605ca2376dc62"
+      },
+      "reports/reproducibility/checkpoints/GSE153855_upstream_scripts.sha256": {
+        "entries": 3,
+        "sha256": "d5ba73fcd2f82aa13fbdb5ec627a213f0638498a1fb08a4c9f29407a37ad0a3e"
+      },
+      "reports/reproducibility/checkpoints/GSE153855_before_sex_sensitivity.sha256": {
+        "entries": 4,
+        "sha256": "fbe4e38f72a9a1b9324652e79685d363ccfa1b49f893a812938312ae8bca650b"
+      },
+      "reports/reproducibility/checkpoints/v26_pooling_correction.sha256": {
+        "entries": 12,
+        "sha256": "2ad8dbbbee8e429e4f223e0adfba316d94091f60efdd95a917a275c1bba49bab"
+      },
+      "reports/reproducibility/checkpoints/chemistry_numerical_verified.sha256": {
+        "entries": 5,
+        "sha256": "a02898f202975bad576f7b36d08c10b8505f76e81e95b570ab3622b8390c1824"
+      },
+      "reports/reproducibility/checkpoints/upstream_DE_numerical_verified.sha256": {
+        "entries": 5,
+        "sha256": "c5c9778f19d5a4ae75991b8f069eb59f31e0f634aaa4ce98a58573658b59e345"
+      }
+    },
+    "primary_pooling_allowed": false,
+    "independence_confirmed": false,
+    "independent_replication_established": false,
+    "publication_readiness_certified": false
+  },
+  "regeneration": {
+    "literature": {
+      "pass": true,
+      "outputs_checked": 25,
+      "report_sha256": "ea0339e67092ca89da12207c2dfa98fd931382b83fb2e955d7adb24b5f02b100"
+    },
+    "center": {
+      "pass": true,
+      "outputs_checked": 30,
+      "report_sha256": "040ed46754145b6f232a237b1ccc4d96f00ca0d9bd478f940b1801f2f060257c"
+    },
+    "sex": {
+      "pass": true,
+      "outputs_checked": 7,
+      "report_sha256": "0c05d047852b3504211b9e18e3f3a9360634a9f53c213691713bd148bb274938"
+    }
+  },
+  "original_outputs_overwritten": false,
+  "formal_statistical_equivalence_established": false,
+  "independent_replication_established": false,
+  "publication_readiness_certified": false
+}
