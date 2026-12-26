@@ -10,6 +10,8 @@ authors:
 repository-code: "https://github.com/mtariqi/t2d-islet-regulatory-genomics"
 license: MIT
 version: "1.2.1"
+doi: "10.5281/zenodo.25648090"
+date-released: "2026-12-26"
 keywords:
   - type 2 diabetes
   - beta cell

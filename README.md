@@ -1,10 +1,17 @@
 # T2D Islet Regulatory Genomics
 
+[![Zenodo DOI v1.2.1](https://zenodo.org/badge/DOI/10.5281/zenodo.25648090.svg)](https://doi.org/10.5281/zenodo.25648090)
+[![Latest release](https://img.shields.io/github/v/release/mtariqi/t2d-islet-regulatory-genomics)](https://github.com/mtariqi/t2d-islet-regulatory-genomics/releases/latest)
+[![Research source integrity](https://github.com/mtariqi/t2d-islet-regulatory-genomics/actions/workflows/r.yml/badge.svg?branch=main)](https://github.com/mtariqi/t2d-islet-regulatory-genomics/actions/workflows/r.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Snakemake workflow](https://img.shields.io/badge/workflow-Snakemake-brightgreen.svg)](workflow/PublicationSnakefile)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--6545--8040-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-6545-8040)
+
 Donor-level human pancreatic beta-cell transcriptomics in type 2 diabetes (T2D).
 
 **Maintainer:** Md Tariqul Islam, Northeastern University · [ORCID](https://orcid.org/0009-0009-6545-8040)
 
-**Publication integration status — December 26, 2026:** V26 sources, including the final laptop-verified publication-specific Snakemake runner and specification, are synchronized. The supplied laptop checkpoint verifies 105 frozen files and reports successful comparison of 62 regenerated outputs across literature, center and exploratory inferred-sex branches. The archived evidence and exact-source overlay are described in the [reproduction guide](docs/publication_v26_integration.md). These are verified archived records, not a new end-to-end execution of this GitHub checkout. The [v1.0.1 release](https://github.com/mtariqi/t2d-islet-regulatory-genomics/releases/tag/v1.0.1) is historical; cite the exact release used.
+**Publication integration status — December 26, 2026:** V26 sources, including the final laptop-verified publication-specific Snakemake runner and specification, are synchronized. The supplied laptop checkpoint verifies 105 frozen files and reports successful comparison of 62 regenerated outputs across literature, center and exploratory inferred-sex branches. The archived evidence and exact-source overlay are described in the [reproduction guide](docs/publication_v26_integration.md). These are verified archived records, not a new end-to-end execution of this GitHub checkout. The [v1.2.1 release](https://github.com/mtariqi/t2d-islet-regulatory-genomics/releases/tag/v1.2.1) was archived on Zenodo on December 26, 2026 ([version-specific DOI](https://doi.org/10.5281/zenodo.25648090)). Earlier releases remain historical archives.
 
 ## Research objective
 
@@ -257,6 +264,16 @@ sha256sum -c reports/reproducibility/publication_v26_evidence/publication_source
 ## Reproducibility and data policy
 
 Do not commit raw cell-expression files, donor-level inferred sex patterns or private metadata, third-party supplementary workbooks, credentials, working manuscript drafts, virtual environments, or generated interactive HTML. Preserve the exact source versions and checksums; cite the original data producers. Code is available under the [MIT license](LICENSE); data reuse terms are separate. Cite the repository using [CITATION.cff](CITATION.cff) and the exact published release/commit used for the analysis.
+
+## Citation
+
+For the V26 publication workflow, cite the immutable software release rather than the changing main branch:
+
+Islam, M. T. (2026). *T2D Islet Regulatory Genomics: donor-level beta-cell transcriptomics in type 2 diabetes* (Version v1.2.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25648090
+
+- [Version-specific DOI: 10.5281/zenodo.25648090](https://doi.org/10.5281/zenodo.25648090) — cite for this exact publication release.
+- [Concept DOI: 10.5281/zenodo.25586516](https://doi.org/10.5281/zenodo.25586516) — resolves across versions.
+- Release commit: [`15bcfe0`](https://github.com/mtariqi/t2d-islet-regulatory-genomics/commit/15bcfe0a3b6d234fea507053f446977672fa11cf).
 
 ## Future work
 
