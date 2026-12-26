@@ -36,7 +36,7 @@ suppressPackageStartupMessages({
 
 counts_path  <- "data/processed/GSE221156/beta_pseudobulk_counts.tsv.gz"
 samples_path <- "metadata/GSE221156_beta_pseudobulk_samples.tsv"
-core_path    <- "metadata/GSE221156_expression/core_supported_genes.tsv"
+core_path    <- "results/expression/GSE221156/robustness/core_supported_genes.tsv"
 module_path  <- "config/gene_sets/proteasome29.tsv"
 primary_path <- "results/expression/GSE221156/primary_DESeq2_edgeR.tsv"
 out_dir      <- "results/robustness/GSE221156/chemistry_interaction"

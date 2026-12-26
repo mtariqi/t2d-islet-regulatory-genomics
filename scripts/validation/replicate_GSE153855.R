@@ -95,7 +95,7 @@ donor_sets <- list(primary_min10 = donors$donor[donors$n_beta >= 10],
 
 score_test <- function(score, dis, expected) {
   f <- lm(score ~ dis); cf <- summary(f)$coefficients; ci <- confint(f)
-  data.frame(estimate_T2D_minus_ND = cf[2, 1], ci_low = ci[2, 1], ci_high = ci[2, 2],
+  data.frame(estimate_T2D_minus_ND = cf[2, 1], se = cf[2, 2], df = df.residual(f), ci_low = ci[2, 1], ci_high = ci[2, 2],
              p_two_sided = cf[2, 4], expected = expected,
              direction_as_expected = sign(cf[2, 1]) == ifelse(expected == "higher", 1, -1))
 }
@@ -117,6 +117,20 @@ for (set in names(donor_sets)) {
   dn <- intersect(core$gene_symbol[core$expected_direction == "down"], rownames(z))
   pg <- intersect(prot$gene_symbol, rownames(z))
   kg <- intersect(kch$gene_symbol, rownames(z))
+
+  if (set == "primary_min10") {
+    export_dir <- "results/validation/common_gene"
+    dir.create(export_dir, recursive = TRUE, showWarnings = FALSE)
+    saveRDS(
+      list(
+        z = z,
+        metadata = data.frame(donor = ds, dis = dis),
+        membership = list(up = up, down = dn, potassium = kg, proteasome = pg)
+      ),
+      file.path(export_dir, "GSE153855_primary.rds")
+    )
+  }
+
   cat("Genes used: core up", length(up), "/", sum(core$expected_direction == "up"),
       "| core down", length(dn), "/", sum(core$expected_direction == "down"),
       "| proteasome", length(pg), "/ 29 | K-channel", length(kg), "/ 5\n")

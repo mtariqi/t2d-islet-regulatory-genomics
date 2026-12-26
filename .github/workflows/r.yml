@@ -1,40 +1,63 @@
-# This workflow uses actions that are not certified by GitHub.
-# They are provided by a third-party and are governed by
-# separate terms of service, privacy policy, and support
-# documentation.
-#
-# See https://github.com/r-lib/actions/tree/master/examples#readme for
-# additional example workflows available for the R community.
-
-name: R
+# Lightweight source-level checks; full scientific reproduction requires
+# the validated source-data files and is performed separately with Snakemake.
+name: Research source integrity
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
   pull_request:
-    branches: [ "main" ]
+    branches: ["main"]
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  build:
-    runs-on: macos-latest
-    strategy:
-      matrix:
-        r-version: ['3.6.3', '4.1.1']
-
+  python-and-signatures:
+    name: Python syntax and frozen signatures
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Set up R ${{ matrix.r-version }}
-        uses: r-lib/actions/setup-r@f57f1301a053485946083d7a45022b278929a78a
+      - uses: actions/setup-python@v5
         with:
-          r-version: ${{ matrix.r-version }}
-      - name: Install dependencies
+          python-version: "3.12"
+      - name: Check Python syntax
+        shell: bash
         run: |
-          install.packages(c("remotes", "rcmdcheck"))
-          remotes::install_deps(dependencies = TRUE)
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+
+          files = subprocess.check_output(["git", "ls-files", "-z", "*.py"]).split(b"\0")
+          paths = [Path(p.decode("utf-8")) for p in files if p]
+          assert paths, "No tracked Python scripts found"
+          for path in paths:
+              compile(path.read_bytes(), str(path), "exec")
+          print(f"PASS: {len(paths)} Python scripts compile")
+          PY
+      - name: Verify frozen signature SHA256 manifests
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum -c config/gene_sets/prereg_v2.sha256
+          sha256sum -c config/gene_sets/proteasome29.sha256
+          sha256sum -c reports/literature/v26_signatures.sha256
+
+  r-syntax:
+    name: R script syntax
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "release"
+      - name: Parse tracked R scripts
         shell: Rscript {0}
-      - name: Check
-        run: rcmdcheck::rcmdcheck(args = "--no-manual", error_on = "error")
-        shell: Rscript {0}
+        run: |
+          files <- list.files(".", pattern = "[.][Rr]$", recursive = TRUE,
+                              full.names = TRUE)
+          stopifnot(length(files) > 0L)
+          for (file in files) {
+            parse(file = file)
+          }
+          cat("PASS:", length(files), "R scripts parse successfully\n")
